@@ -50,8 +50,6 @@ export const NEWS_FEEDS = [
   { name: 'BioPharma Dive', url: 'https://www.biopharmadive.com/feeds/news/' },
   { name: 'STAT', url: 'https://www.statnews.com/feed/' },
   { name: 'Fierce Biotech', url: 'https://www.fiercebiotech.com/rss/xml' },
-  { name: 'Endpoints News', url: 'https://endpts.com/feed/' },
-  { name: 'FDA press releases', url: 'https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml' },
 ];
 
 const KEEP_DAYS = 45;          // drop items older than this
@@ -93,14 +91,18 @@ export function parseFeed(xml) {
 }
 
 export function isoDate(s) {
-  const d = new Date(s);
+  const d = new Date(String(s || '').replace(/(\d)(am|pm)\b/i, '$1 $2'));
   return isNaN(d) ? null : d.toISOString().slice(0, 10);
 }
 
-// PubMed sortpubdate looks like "2026/11/28 00:00"
+// Prefer the day the paper entered PubMed; issue dates can be months in the future.
 function pubmedDate(r) {
-  const s = (r.sortpubdate || r.epubdate || r.pubdate || '').slice(0, 10).replace(/\//g, '-');
-  return isoDate(s) || null;
+  const h = (r.history || []).find((x) => x.pubstatus === 'entrez') || (r.history || []).find((x) => x.pubstatus === 'pubmed');
+  for (const s of [h?.date, r.epubdate, r.sortpubdate]) {
+    const d = s && isoDate(String(s).slice(0, 10).replace(/\//g, '-'));
+    if (d) return d;
+  }
+  return null;
 }
 
 export function matchTopics(text) {
@@ -200,11 +202,13 @@ export async function run({ fetchImpl = fetch, outPath, now = new Date(), email 
   for (const it of prev.items || []) byId.set(it.id, it);
   for (const it of fresh) {
     const old = byId.get(it.id);
+    if (!it.date || it.date > today) it.date = null; // no date or a future issue date: show the day first seen
     if (old) Object.assign(old, { ...it, firstSeen: old.firstSeen || today, topics: [...new Set([...(old.topics || []), ...it.topics])] });
     else byId.set(it.id, { ...it, firstSeen: today });
   }
   const cutoff = new Date(now - KEEP_DAYS * 864e5).toISOString().slice(0, 10);
   const items = [...byId.values()]
+    .map((it) => (it.date && it.date > today ? { ...it, date: null } : it))
     .filter((it) => (it.date || it.firstSeen) >= cutoff)
     .sort((a, b) => (b.date || b.firstSeen).localeCompare(a.date || a.firstSeen));
 

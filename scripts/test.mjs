@@ -17,14 +17,14 @@ const fake = async (url) => {
   const ok = (body) => ({ ok: true, status: 200, text: async () => body });
   if (url.includes('esearch')) return ok(JSON.stringify({ esearchresult: { idlist: ['41000001', '41000002'] } }));
   if (url.includes('esummary')) return ok(JSON.stringify({ result: {
-    41000001: { uid: '41000001', title: 'Semaglutide &amp; outcomes.', fulljournalname: 'NEJM', sortpubdate: '2026/11/28 00:00', authors: [{ name: 'A B' }, { name: 'C D' }, { name: 'E F' }, { name: 'G H' }] },
-    41000002: { uid: '41000002', title: 'Second paper', source: 'Cell', sortpubdate: '2026/11/20 00:00', authors: [] } } }));
+    41000001: { uid: '41000001', title: 'Semaglutide &amp; outcomes.', fulljournalname: 'NEJM', sortpubdate: '2027/04/01 00:00', history: [{ pubstatus: 'entrez', date: '2026/11/28 06:24' }], authors: [{ name: 'A B' }, { name: 'C D' }, { name: 'E F' }, { name: 'G H' }] },
+    41000002: { uid: '41000002', title: 'Second paper', source: 'Cell', sortpubdate: '2027/02/01 00:00', authors: [] } } }));
   if (url.includes('clinicaltrials.gov')) return ok(JSON.stringify({ studies: [{ protocolSection: {
     identificationModule: { nctId: 'NCT07000001', briefTitle: 'A Phase 3 Study' },
     statusModule: { overallStatus: 'RECRUITING', lastUpdatePostDateStruct: { date: '2026-11-25' } },
     designModule: { phases: ['PHASE3'] }, sponsorCollaboratorsModule: { leadSponsor: { name: 'Lilly' } } } }] }));
   if (url.includes('fiercebiotech')) return { ok: false, status: 403, text: async () => '' };
-  if (url.includes('fda.gov')) return ok(atom);
+  if (url.includes('statnews')) return ok(atom);
   return ok(rss);
 };
 
@@ -44,6 +44,7 @@ const d1 = await run({ fetchImpl: fake, outPath: OUT, now: new Date('2026-11-30T
 const pm = d1.items.find((i) => i.id === 'pm-41000001');
 assert.equal(pm.title, 'Semaglutide & outcomes.');
 assert.equal(pm.date, '2026-11-28');
+assert.equal(d1.items.find((i) => i.id === 'pm-41000002').date, null, 'future issue date dropped');
 assert.equal(pm.meta[0], 'A B, C D, E F et al.');
 assert.equal(pm.topics.length, 9, 'same paper under every topic is merged into one item');
 const ct = d1.items.find((i) => i.id === 'ct-NCT07000001');
