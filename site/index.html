@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BioSignal — biotech research pulse</title>
+<meta name="description" content="New papers, clinical trial updates and industry news across 9 biotech topics, refreshed daily from PubMed, ClinicalTrials.gov and news feeds.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23d1356f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: clinical and calm, like a lab monitor read at a glance.
+   IDEA: an H&E-stained slide: papers in hematoxylin violet, trials in eosin pink, news in slate.
+   PICTURE: a 30-day pulse trace of new signals by type, at the top.
+   COLOUR/TYPE: white ground, near-black ink, violet + pink stains; Space Grotesk + Inter.
+   LAYOUT: header band with trace, sticky filter bar, one readable column of signals. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#0f1117);--ink:light-dark(#14161c,#e9eaf0);--mute:light-dark(#5d6270,#9aa0ae);
+ --line:light-dark(#e4e5ea,#262a35);--panel:light-dark(#f6f5fa,#171a23);
+ --paper:light-dark(#4b3fb8,#9d93ff);--trial:light-dark(#d1356f,#ff7aa8);--news:light-dark(#5b6b7d,#93a4b8);
+ --hi:light-dark(#fff2b8,#4a3f10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(4vw,16px)}
+header{border-bottom:1px solid var(--line);padding:28px 0 18px}
+.brand{display:flex;align-items:center;gap:10px;font:700 15px 'Space Grotesk',sans-serif;letter-spacing:.01em}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--trial);box-shadow:0 0 0 4px color-mix(in srgb,var(--trial) 22%,transparent)}
+@media(prefers-reduced-motion:no-preference){.dot{animation:beat 1.6s infinite}@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.35)}30%{transform:scale(1)}}}
+h1{font:700 clamp(30px,5vw,48px)/1.05 'Space Grotesk',sans-serif;margin:14px 0 8px;text-wrap:balance}
+.lede{color:var(--mute);max-width:62ch;margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;margin:20px 0 6px}
+.stat b{display:block;font:700 28px/1.1 'Space Grotesk',sans-serif}
+.stat span{color:var(--mute);font-size:13px}
+.fig{position:relative;height:150px;margin-top:14px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:6px}
+.key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-110%);opacity:0;transition:opacity .1s}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row+.row{margin-top:10px}
+input[type=search]{flex:1 1 220px;font:16px Inter,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+button{font:500 14px Inter,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--paper);outline-offset:2px}
+button small{opacity:.65;margin-left:4px;font-variant-numeric:tabular-nums}
+.chips{overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px;scrollbar-width:thin}
+.chips button{flex:none}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.seg button{border:0;border-radius:0;min-height:40px}
+main{padding:8px 0 40px}
+.count{color:var(--mute);font-size:14px;margin:14px 0 4px}
+.item{display:grid;grid-template-columns:86px minmax(0,1fr) 44px;gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.when{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap;padding-top:3px}
+.type{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;color:#fff;margin-bottom:6px}
+.t-paper{background:var(--paper)}.t-trial{background:var(--trial)}.t-news{background:var(--news)}
+:root[data-theme=dark] .type,.type{color:var(--bg)}
+.item h2{font:600 17px/1.35 Inter,sans-serif;margin:0 0 4px}
+.item h2 a{text-decoration:none}.item h2 a:hover{text-decoration:underline}
+.src{font-size:14px;color:var(--mute)}
+.sum{font-size:14px;color:var(--mute);margin:6px 0 0;max-width:70ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tags button{font-size:12px;min-height:28px;padding:2px 10px}
+.new{font-size:12px;font-weight:600;color:var(--trial);margin-left:6px}
+.save{width:44px;height:44px;padding:0;border-radius:50%;font-size:18px;line-height:1}
+.save[aria-pressed=true]{background:var(--hi);color:var(--ink);border-color:var(--hi)}
+mark{background:var(--hi);color:inherit;border-radius:2px}
+.more{display:block;margin:20px auto 0}
+.empty{padding:48px 0;text-align:center;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--mute)}
+footer ul{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px 20px}
+.ok::before{content:'●';color:var(--paper);margin-right:6px}.bad::before{content:'●';color:var(--trial);margin-right:6px}
+@media(max-width:600px){.item{grid-template-columns:minmax(0,1fr) 44px}.when{grid-column:1/-1;order:-1;padding:0}.stat b{font-size:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><span class="dot" aria-hidden="true"></span>BioSignal</div>
+  <h1>The pulse of biotech research</h1>
+  <p class="lede">New papers, clinical trial updates and industry news across 9 topics, pulled each morning from PubMed, ClinicalTrials.gov and biotech news feeds.</p>
+  <div class="stats" id="stats"></div>
+  <div class="fig" id="fig"><svg id="trace" role="img" aria-label="New signals per day, last 30 days"></svg><div class="tip" id="tip"></div></div>
+  <div class="key"><span><i style="background:var(--paper)"></i>Papers</span><span><i style="background:var(--trial)"></i>Trials</span><span><i style="background:var(--news)"></i>News</span><span>New signals per day, last 30 days</span></div>
+</div></header>
+
+<div class="bar"><div class="wrap">
+  <div class="row">
+    <input type="search" id="q" placeholder="Search titles, journals, sponsors…" aria-label="Search signals">
+    <div class="seg" role="group" aria-label="Type" id="types"></div>
+  </div>
+  <div class="row chips" id="topics" role="group" aria-label="Topic"></div>
+  <div class="row">
+    <button id="fresh" aria-pressed="false">New this week</button>
+    <button id="saved" aria-pressed="false">Saved <small id="nsaved">0</small></button>
+  </div>
+</div></div>
+
+<main class="wrap" id="main"><p class="empty">Loading signals…</p></main>
+
+<footer><div class="wrap">
+  <div id="updated"></div>
+  <ul id="srcs"></ul>
+  <p>Links open the original source. BioSignal summarizes public listings and is not medical advice.</p>
+</div></footer>
+
+<script>
+{
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('bs:' + k)) ?? d; } catch { return d; } },
+                set(k, v) { try { localStorage.setItem('bs:' + k, JSON.stringify(v)); } catch {} } };
+const TYPES = [['all', 'All'], ['paper', 'Papers'], ['trial', 'Trials'], ['news', 'News']];
+const state = { topic: 'all', type: store.get('type', 'all'), q: '', fresh: false, savedOnly: false, shown: 30 };
+let saved = new Set(store.get('saved', []));
+let D = { items: [], topics: [], sources: {} };
+let labels = {};
+
+const fmt = (d) => d ? new Date(d + 'T12:00:00').toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) : '';
+const daysAgo = (d) => Math.round((Date.now() - new Date(d + 'T12:00:00')) / 864e5);
+const isNew = (it) => it.firstSeen && daysAgo(it.firstSeen) <= 7;
+
+function filtered(ignoreTopic) {
+  const q = state.q.trim().toLowerCase();
+  return D.items.filter((it) =>
+    (ignoreTopic || state.topic === 'all' || it.topics.includes(state.topic)) &&
+    (state.type === 'all' || it.type === state.type) &&
+    (!state.fresh || isNew(it)) &&
+    (!state.savedOnly || saved.has(it.id)) &&
+    (!q || [it.title, it.source, it.summary, ...(it.meta || [])].join(' ').toLowerCase().includes(q)));
+}
+
+function hl(text) {
+  const t = esc(text), q = state.q.trim();
+  if (q.length < 2) return t;
+  const re = new RegExp(esc(q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+  return t.replace(re, (m) => `<mark>${m}</mark>`);
+}
+
+function renderControls() {
+  $('#types').innerHTML = TYPES.map(([v, l]) => `<button data-type="${v}" aria-pressed="${state.type === v}">${l}</button>`).join('');
+  const pool = filtered(true);
+  const n = (id) => id === 'all' ? pool.length : pool.filter((i) => i.topics.includes(id)).length;
+  $('#topics').innerHTML = [{ id: 'all', label: 'All topics' }, ...D.topics]
+    .map((t) => `<button data-topic="${esc(t.id)}" aria-pressed="${state.topic === t.id}">${esc(t.label)}<small>${n(t.id)}</small></button>`).join('');
+  $('#fresh').setAttribute('aria-pressed', state.fresh);
+  $('#saved').setAttribute('aria-pressed', state.savedOnly);
+  $('#nsaved').textContent = saved.size;
+}
+
+function renderList() {
+  const list = filtered();
+  if (!list.length) {
+    $('#main').innerHTML = `<p class="empty">${state.savedOnly && !saved.size ? 'Nothing saved yet. Tap ☆ on any signal to keep it here.' : 'No signals match these filters.'}</p>`;
+    return;
+  }
+  const rows = list.slice(0, state.shown).map((it) => `
+    <article class="item">
+      <div class="when">${esc(fmt(it.date || it.firstSeen))}</div>
+      <div>
+        <span class="type t-${esc(it.type)}">${it.type === 'paper' ? 'Paper' : it.type === 'trial' ? 'Trial' : 'News'}</span>${isNew(it) ? '<span class="new">New</span>' : ''}
+        <h2><a href="${esc(it.url)}" target="_blank" rel="noopener">${hl(it.title)}</a></h2>
+        <div class="src">${hl([it.source, ...(it.meta || [])].filter(Boolean).join(' · '))}</div>
+        ${it.summary ? `<p class="sum">${hl(it.summary.slice(0, 220))}${it.summary.length > 220 ? '…' : ''}</p>` : ''}
+        <div class="tags">${it.topics.map((t) => `<button data-topic="${esc(t)}">${esc(labels[t] || t)}</button>`).join('')}</div>
+      </div>
+      <button class="save" data-save="${esc(it.id)}" aria-pressed="${saved.has(it.id)}" aria-label="${saved.has(it.id) ? 'Remove from saved' : 'Save'}">${saved.has(it.id) ? '★' : '☆'}</button>
+    </article>`).join('');
+  $('#main').innerHTML = `<p class="count">${list.length} signal${list.length === 1 ? '' : 's'}${state.topic !== 'all' ? ' in ' + esc(labels[state.topic]) : ''}</p>${rows}` +
+    (list.length > state.shown ? `<button class="more" id="more">Show more (${list.length - state.shown} left)</button>` : '');
+}
+
+function renderStats() {
+  const c = (t) => D.items.filter((i) => i.type === t).length;
+  const wk = D.items.filter(isNew).length;
+  $('#stats').innerHTML = [[D.items.length, 'signals, last 45 days'], [wk, 'new this week'], [c('paper'), 'papers'], [c('trial'), 'trial updates'], [c('news'), 'news stories']]
+    .map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
+  const up = new Date(D.updated);
+  $('#updated').textContent = isNaN(up) ? '' : `Last refreshed ${up.toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })}. Sources:`;
+  $('#srcs').innerHTML = Object.entries(D.sources || {}).map(([k, v]) =>
+    `<li class="${v.ok ? 'ok' : 'bad'}">${esc(k)}: ${v.ok ? `${v.items} items` : 'unavailable this run'}</li>`).join('');
+}
+
+const svg = $('#trace');
+function drawTrace() {
+  const W = svg.clientWidth, H = svg.clientHeight;
+  if (!W) return;
+  const days = [...Array(30)].map((_, i) => { const d = new Date(Date.now() - (29 - i) * 864e5); return d.toISOString().slice(0, 10); });
+  const by = Object.fromEntries(days.map((d) => [d, { paper: 0, trial: 0, news: 0 }]));
+  for (const it of filtered()) { const d = it.date || it.firstSeen; if (by[d]) by[d][it.type]++; }
+  const max = Math.max(4, ...days.map((d) => by[d].paper + by[d].trial + by[d].news));
+  const bw = W / 30, gap = Math.min(4, bw * .25), base = H - 18;
+  let out = `<line x1="0" x2="${W}" y1="${base}" y2="${base}" stroke="var(--line)"/>`;
+  days.forEach((d, i) => {
+    let y = base;
+    for (const t of ['paper', 'trial', 'news']) {
+      const h = by[d][t] / max * (base - 6);
+      if (h) { y -= h; out += `<rect x="${i * bw + gap / 2}" y="${y}" width="${bw - gap}" height="${h}" rx="2" fill="var(--${t})"/>`; }
+    }
+    out += `<rect class="hit" data-i="${i}" x="${i * bw}" y="0" width="${bw}" height="${H}" fill="transparent"/>`;
+  });
+  const step = W < 520 ? 10 : 5;
+  days.forEach((d, i) => { if ((29 - i) % step === 0) out += `<text x="${i * bw + bw / 2}" y="${H - 2}" font-size="11" text-anchor="middle" fill="var(--mute)">${i === 29 ? 'Today' : fmt(d)}</text>`; });
+  svg.innerHTML = out;
+  svg.onpointermove = (e) => {
+    const r = e.target.closest('.hit'); const tip = $('#tip');
+    if (!r) { tip.style.opacity = 0; return; }
+    const d = days[r.dataset.i], v = by[d];
+    tip.textContent = `${fmt(d)}: ${v.paper} papers, ${v.trial} trials, ${v.news} news`;
+    tip.style.left = Math.min(Math.max(+r.getAttribute('x') + bw / 2, 110), W - 110) + 'px'; tip.style.top = '20px'; tip.style.opacity = 1;
+  };
+  svg.onpointerleave = () => { $('#tip').style.opacity = 0; };
+}
+const ro = new ResizeObserver(drawTrace); ro.observe(svg);
+
+function render() { renderControls(); renderList(); drawTrace(); }
+function setTopic(t) { state.topic = t; state.shown = 30; history.replaceState(null, '', t === 'all' ? location.pathname : '#' + t); render(); }
+
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.type) { state.type = b.dataset.type; store.set('type', state.type); state.shown = 30; render(); }
+  else if (b.dataset.topic) { setTopic(b.dataset.topic); if (b.closest('.tags')) window.scrollTo({ top: $('.bar').offsetTop, behavior: 'smooth' }); }
+  else if (b.dataset.save) { const id = b.dataset.save; saved.has(id) ? saved.delete(id) : saved.add(id); store.set('saved', [...saved]); renderControls(); renderList(); }
+  else if (b.id === 'fresh') { state.fresh = !state.fresh; state.shown = 30; render(); }
+  else if (b.id === 'saved') { state.savedOnly = !state.savedOnly; state.shown = 30; render(); }
+  else if (b.id === 'more') { state.shown += 30; renderList(); }
+});
+let tq; $('#q').addEventListener('input', (e) => { clearTimeout(tq); tq = setTimeout(() => { state.q = e.target.value; state.shown = 30; render(); }, 150); });
+addEventListener('hashchange', () => { const h = location.hash.slice(1); if (labels[h]) { state.topic = h; render(); } });
+
+fetch('data/signals.json', { cache: 'no-cache' })
+  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then((d) => {
+    D = d; labels = Object.fromEntries(d.topics.map((t) => [t.id, t.label]));
+    const h = location.hash.slice(1); if (labels[h]) state.topic = h;
+    renderStats(); render();
+  })
+  .catch(() => { $('#main').innerHTML = '<p class="empty">Signals haven’t been collected yet. The first daily run fills this page.</p>'; });
+}
+</script>
+</body>
+</html>

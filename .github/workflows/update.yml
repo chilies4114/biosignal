@@ -1,0 +1,53 @@
+name: Refresh signals and publish
+
+on:
+  schedule:
+    - cron: '17 13 * * *'   # every day, 5:17 AM Pacific (6:17 AM in summer)
+  workflow_dispatch:        # "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths: ['site/index.html', 'scripts/**', '.github/workflows/**']
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run offline tests
+        run: node scripts/test.mjs
+      - name: Fetch new signals
+        env:
+          NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
+        run: node scripts/fetch.mjs
+      - name: Save today's data
+        run: |
+          git config user.name "biosignal-bot"
+          git config user.email "biosignal-bot@users.noreply.github.com"
+          git add site/data/signals.json
+          git diff --staged --quiet || git commit -m "Daily signals $(date -u +%F)"
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: refresh
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
