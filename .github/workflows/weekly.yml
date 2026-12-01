@@ -21,7 +21,7 @@ jobs:
       - name: Send Telegram
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || '8604375831' }}
         run: node scripts/digest.mjs telegram
       - name: Send email
         if: ${{ !cancelled() && steps.build.outcome == 'success' && env.HAS_MAIL == 'true' }}
