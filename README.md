@@ -7,7 +7,7 @@ The pulse of biotech research: new papers, clinical trial updates and industry n
 **Sources**
 - PubMed (NCBI E-utilities): papers added in the last 30 days
 - ClinicalTrials.gov API v2: most recently updated studies
-- News RSS: BioPharma Dive, STAT, Fierce Biotech, Endpoints News, FDA press releases (stories are matched to topics by keyword)
+- News RSS: BioPharma Dive, STAT, Fierce Biotech (stories are matched to topics by keyword)
 
 ## How it works
 
@@ -31,7 +31,7 @@ Optional: add a repository secret `NCBI_EMAIL` with your email. NCBI asks automa
 Every Monday morning `.github/workflows/weekly.yml` sends the week's new signals (top items per topic, with links back to the site).
 
 Repository secrets (Settings → Secrets and variables → Actions):
-- `TELEGRAM_BOT_TOKEN`: from @BotFather. `TELEGRAM_CHAT_ID` is optional: message your bot once and the first run prints your chat ID.
+- `TELEGRAM_BOT_TOKEN` (or `TELEGRAM`): from @BotFather. `TELEGRAM_CHAT_ID` is optional: message your bot once and the first run prints your chat ID.
 - `MAIL_USERNAME` and `MAIL_PASSWORD`: your email address and an app password (Yahoo by default). Optional: `MAIL_TO` (defaults to MAIL_USERNAME) and `MAIL_SERVER` (for example `smtp.gmail.com`).
 
 Test it any time: Actions → "Weekly digest (Telegram + email)" → Run workflow.
