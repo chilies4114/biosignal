@@ -1,0 +1,41 @@
+name: Weekly digest (Telegram + email)
+
+on:
+  schedule:
+    - cron: '47 14 * * 1'   # Mondays, 6:47 AM Pacific (7:47 AM in summer), after the daily refresh
+  workflow_dispatch:        # "Run workflow" button, for a test send
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    env:
+      HAS_MAIL: ${{ secrets.MAIL_USERNAME != '' && secrets.MAIL_PASSWORD != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build this week's digest
+        id: build
+        run: node scripts/digest.mjs build
+      - name: Send Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node scripts/digest.mjs telegram
+      - name: Send email
+        if: ${{ !cancelled() && steps.build.outcome == 'success' && env.HAS_MAIL == 'true' }}
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: ${{ secrets.MAIL_SERVER || 'smtp.mail.yahoo.com' }}
+          server_port: 465
+          secure: true
+          username: ${{ secrets.MAIL_USERNAME }}
+          password: ${{ secrets.MAIL_PASSWORD }}
+          subject: ${{ steps.build.outputs.subject }}
+          to: ${{ secrets.MAIL_TO || secrets.MAIL_USERNAME }}
+          from: BioSignal <${{ secrets.MAIL_USERNAME }}>
+          html_body: file://digest/email.html
+      - name: No email settings yet
+        if: ${{ env.HAS_MAIL != 'true' }}
+        run: echo "::notice::Add MAIL_USERNAME and MAIL_PASSWORD secrets to get the email digest."

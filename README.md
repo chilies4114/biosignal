@@ -26,6 +26,16 @@ A source that fails on a given day is skipped and listed as "unavailable this ru
 
 Optional: add a repository secret `NCBI_EMAIL` with your email. NCBI asks automated tools to identify themselves.
 
+## Weekly digest (Telegram + email)
+
+Every Monday morning `.github/workflows/weekly.yml` sends the week's new signals (top items per topic, with links back to the site).
+
+Repository secrets (Settings → Secrets and variables → Actions):
+- `TELEGRAM_BOT_TOKEN`: from @BotFather. `TELEGRAM_CHAT_ID` is optional: message your bot once and the first run prints your chat ID.
+- `MAIL_USERNAME` and `MAIL_PASSWORD`: your email address and an app password (Yahoo by default). Optional: `MAIL_TO` (defaults to MAIL_USERNAME) and `MAIL_SERVER` (for example `smtp.gmail.com`).
+
+Test it any time: Actions → "Weekly digest (Telegram + email)" → Run workflow.
+
 ## Test
 
 ```
