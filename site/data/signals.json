@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:08:01.447Z",
+ "updated": "2026-12-01T00:00:55.732Z",
  "topics": [
   {
    "id": "glp1",
@@ -925,6 +925,20 @@
    "summary": "The FDA has delayed its approval decision for Vertex Pharmaceuticals’ kidney disease treatment povetacicept by three months, although analysts remain bullish about the drug’s prospects.",
    "meta": [],
    "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "nw-https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/",
+   "type": "news",
+   "topics": [
+    "oncology"
+   ],
+   "title": "STAT+: RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
+   "url": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/",
+   "source": "STAT",
+   "date": "2026-11-30",
+   "summary": "Welcome to STAT's newsletter from Radiological Society of North America's 2026 annual meeting in Chicago.",
+   "meta": [],
+   "firstSeen": "2026-12-01"
   },
   {
    "id": "pm-43106752",
