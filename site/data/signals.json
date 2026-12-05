@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:30:49.983Z",
+ "updated": "2026-12-05T21:20:13.093Z",
  "topics": [
   {
    "id": "glp1",
@@ -943,6 +943,96 @@
    "summary": "Boston Scientific has received FDA approval for the SEISMIQ 4CE Coronary Intravascular Lithotripsy (IVL) Catheter for patients with severely calcified coronary artery disease (CAD).",
    "meta": [],
    "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "pm-43138008",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Genetic and epigenetic divergence among Arabidopsis thaliana Col-0 laboratory lineages since the 1950s.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138008/",
+   "source": "Proceedings of the National Academy of Sciences of the United States of America",
+   "date": "2026-12-04",
+   "meta": [
+    "Tadros AM, Zhang Z, Yao N et al."
+   ],
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "pm-43139846",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Senolytic treatment improves islet transplantation outcomes in preclinical models of diabetes.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43139846/",
+   "source": "Nature metabolism",
+   "date": "2026-12-04",
+   "meta": [
+    "Iwasaki K, Carapeto P, Hollister-Lock J et al."
+   ],
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "pm-43139121",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Targeting Cellular Pseudo-Senescence to Overcome PARP inhibitors Resistance in BRCA1-Mutated Breast Cancer.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43139121/",
+   "source": "Cancer letters",
+   "date": "2026-12-04",
+   "meta": [
+    "Tian Z, Chatla S, Indulkar S et al."
+   ],
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "pm-43139071",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Senolytic UBX1325 (foselutoclax) in diabetic macular edema: the ASPIRE phase 2b trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43139071/",
+   "source": "Aging",
+   "date": "2026-12-04",
+   "meta": [
+    "Sapieha P, Grossi F, Klier S et al."
+   ],
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "pm-43138827",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "Immuno-epigenetic landscape of T-cell reprograming in prostate cancer.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138827/",
+   "source": "Pathology, research and practice",
+   "date": "2026-12-04",
+   "meta": [
+    "Sakthi Dharshini B, Sarkar K"
+   ],
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "pm-43138638",
+   "type": "paper",
+   "topics": [
+    "pharma"
+   ],
+   "title": "An Innovative Therapy for the Treatment of Severe Frostbite Using the Prostacyclin Mimetic Iloprost.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138638/",
+   "source": "Cardiology in review",
+   "date": "2026-12-04",
+   "meta": [
+    "Zottola AM, Frishman WH"
+   ],
+   "firstSeen": "2026-12-05"
   },
   {
    "id": "ct-NCT07888595",
@@ -5618,6 +5708,21 @@
    "firstSeen": "2026-11-30"
   },
   {
+   "id": "pm-43033601",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Pre-apheresis T-cell fitness in chimeric antigen receptor T-cell therapy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43033601/",
+   "source": "Translational oncology",
+   "date": "2026-11-14",
+   "meta": [
+    "Chun Y, Li Q, Zhu X"
+   ],
+   "firstSeen": "2026-12-05"
+  },
+  {
    "id": "pm-43024197",
    "type": "paper",
    "topics": [
@@ -5858,6 +5963,21 @@
     "Düking P, Giurgiu M, Halson S et al."
    ],
    "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "pm-42998362",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "DNA methylation of nuclear donor cells and cloning efficiency in cattle.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42998362/",
+   "source": "Theriogenology",
+   "date": "2026-11-07",
+   "meta": [
+    "Moura AO, Caetano AR, Pimenta LKL et al."
+   ],
+   "firstSeen": "2026-12-05"
   },
   {
    "id": "pm-42992850",
