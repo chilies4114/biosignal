@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:20:13.093Z",
+ "updated": "2026-12-06T21:21:21.013Z",
  "topics": [
   {
    "id": "glp1",
@@ -66,11 +66,85 @@
   "Fierce Biotech": {
    "ok": 1,
    "failed": 0,
-   "items": 9,
+   "items": 10,
    "errors": []
   }
  },
  "items": [
+  {
+   "id": "pm-43144362",
+   "type": "paper",
+   "topics": [
+    "mrna"
+   ],
+   "title": "A Modular mRNA-LNP Platform Designed to Promote in vivo Self-Assembly of Antigen-Displaying Extracellular Vesicles Elicits Antitumor Immunity in Mice.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43144362/",
+   "source": "International journal of nanomedicine",
+   "date": "2026-12-06",
+   "meta": [
+    "Li Q, Liu C, Chen J et al."
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "id": "nw-https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+   "type": "news",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
+   "url": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+   "source": "Fierce Biotech",
+   "date": "2026-12-06",
+   "summary": "The US Medicare agency has proposed limiting coverage criteria for continuous glucose monitors (CGMs)—a move that prompted stocks to slide 15% for Dexcom and 4% for Abbott.",
+   "meta": [],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "id": "pm-43143480",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "After VOLGA: How Much Perioperative Therapy Does Muscle-invasive Bladder Cancer Need?",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143480/",
+   "source": "European urology oncology",
+   "date": "2026-12-05",
+   "meta": [
+    "Miyajima K, Miszczyk M, Pradere B et al."
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "id": "pm-43142253",
+   "type": "paper",
+   "topics": [
+    "pharma"
+   ],
+   "title": "Discovery of a Highly Potent and Orally Bioavailable ERα-Targeting PROTAC with Broad Activity in ESR1-Wild-Type and ESR1-Mutant Breast Cancer.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43142253/",
+   "source": "Journal of medicinal chemistry",
+   "date": "2026-12-05",
+   "meta": [
+    "Xu F, Zhou G, Xue W et al."
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
+   "id": "pm-43142609",
+   "type": "paper",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Comprehensive Assessment of Corticomotor Excitability and Autonomic Dysfunction in Patients with Nonspecific Chronic Low Back Pain: A Case-Control Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43142609/",
+   "source": "Annals of African medicine",
+   "date": "2026-12-05",
+   "meta": [
+    "Wakode SL, Gour R, Santoshi JA et al."
+   ],
+   "firstSeen": "2026-12-06"
+  },
   {
    "id": "ct-NCT07067151",
    "type": "trial",
@@ -4538,6 +4612,21 @@
    "firstSeen": "2026-11-30"
   },
   {
+   "id": "pm-43103656",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Senescence-driven immune dysfunction in hepatobiliary cancer: From microenvironmental mechanisms to therapeutic insights.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103656/",
+   "source": "Cancer letters",
+   "date": "2026-11-27",
+   "meta": [
+    "Deng J, Li K, Gao Q et al."
+   ],
+   "firstSeen": "2026-12-06"
+  },
+  {
    "id": "pm-43094263",
    "type": "paper",
    "topics": [
@@ -5344,6 +5433,21 @@
     "Rossatto T, de Andrade Oliveira R, Manica A et al."
    ],
    "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "pm-43064178",
+   "type": "paper",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Tschimganine and isobornyl acrylate induce cell death via Nat2, a FAM210A/B-like protein, in fission yeast.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43064178/",
+   "source": "Chemico-biological interactions",
+   "date": "2026-11-20",
+   "meta": [
+    "Okui M, Ohtsuka H, Tada M et al."
+   ],
+   "firstSeen": "2026-12-06"
   },
   {
    "id": "pm-43058036",
