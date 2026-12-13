@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:36:56.735Z",
+ "updated": "2026-12-13T05:16:46.082Z",
  "topics": [
   {
    "id": "glp1",
@@ -60,7 +60,7 @@
   "STAT": {
    "ok": 1,
    "failed": 0,
-   "items": 2,
+   "items": 5,
    "errors": []
   },
   "Fierce Biotech": {
@@ -73,6 +73,63 @@
   }
  },
  "items": [
+  {
+   "id": "pm-43177867",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Polygenic Risk, Multidomain Aging Trajectories, and Longevity among U.S. Older Adults.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43177867/",
+   "source": "The journals of gerontology. Series A, Biological sciences and medical sciences",
+   "date": "2026-12-12",
+   "meta": [
+    "Chen S, Feryn A, Wiedrick J et al."
+   ],
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "nw-https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/",
+   "type": "news",
+   "topics": [
+    "oncology"
+   ],
+   "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+   "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/",
+   "source": "STAT",
+   "date": "2026-12-12",
+   "summary": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.",
+   "meta": [],
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "nw-https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
+   "type": "news",
+   "topics": [
+    "crispr"
+   ],
+   "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+   "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
+   "source": "STAT",
+   "date": "2026-12-12",
+   "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
+   "meta": [],
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "nw-https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/",
+   "type": "news",
+   "topics": [
+    "oncology"
+   ],
+   "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
+   "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/",
+   "source": "STAT",
+   "date": "2026-12-12",
+   "summary": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping about.\"",
+   "meta": [],
+   "firstSeen": "2026-12-13"
+  },
   {
    "id": "ct-NCT07067151",
    "type": "trial",
