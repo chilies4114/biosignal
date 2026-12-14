@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:16:46.082Z",
+ "updated": "2026-12-14T04:27:32.508Z",
  "topics": [
   {
    "id": "glp1",
@@ -60,7 +60,7 @@
   "STAT": {
    "ok": 1,
    "failed": 0,
-   "items": 5,
+   "items": 6,
    "errors": []
   },
   "Fierce Biotech": {
@@ -73,6 +73,35 @@
   }
  },
  "items": [
+  {
+   "id": "pm-43180810",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "TKI and ICI Therapies in Hepatocellular Carcinoma: Mechanisms, Resistance, and Translation in the Era of TKI-ICI and Dual ICI Regimens.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180810/",
+   "source": "Journal of hepatocellular carcinoma",
+   "date": "2026-12-13",
+   "meta": [
+    "Xie B, Deng H, Tang B et al."
+   ],
+   "firstSeen": "2026-12-14"
+  },
+  {
+   "id": "nw-https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/",
+   "type": "news",
+   "topics": [
+    "oncology"
+   ],
+   "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+   "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/",
+   "source": "STAT",
+   "date": "2026-12-13",
+   "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
+   "meta": [],
+   "firstSeen": "2026-12-14"
+  },
   {
    "id": "pm-43177867",
    "type": "paper",
@@ -129,6 +158,111 @@
    "summary": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping about.\"",
    "meta": [],
    "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "pm-43179979",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "The inflammatory milieu of cellular senescence in age-related liver diseases: A two-decade trajectory mapping of mechanisms and translational frontiers.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179979/",
+   "source": "Experimental gerontology",
+   "date": "2026-12-12",
+   "meta": [
+    "Jin X, Ma Y, Tang Y et al."
+   ],
+   "firstSeen": "2026-12-14"
+  },
+  {
+   "id": "pm-43179725",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Obecabtagene autoleucel in adult R/R B-ALL: deep molecular remission as a predictor of outcomes.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179725/",
+   "source": "Blood advances",
+   "date": "2026-12-12",
+   "meta": [
+    "Jabbour E, Roddie C, Park JH et al."
+   ],
+   "firstSeen": "2026-12-14"
+  },
+  {
+   "id": "pm-43179240",
+   "type": "paper",
+   "topics": [
+    "pharma"
+   ],
+   "title": "Endothelin receptor antagonists for chronic kidney disease.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179240/",
+   "source": "Nephron",
+   "date": "2026-12-12",
+   "meta": [
+    "Iatridi F, Theodorakopoulou M, Anyfanti P"
+   ],
+   "firstSeen": "2026-12-14"
+  },
+  {
+   "id": "pm-43179406",
+   "type": "paper",
+   "topics": [
+    "crispr"
+   ],
+   "title": "Inducible Systems of Genetically Engineered Mouse Models Provide Valuable Tools for Elucidating Gene Function During Wound Healing.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179406/",
+   "source": "Methods in molecular biology (Clifton, N.J.)",
+   "date": "2026-12-12",
+   "meta": [
+    "Longmate WM"
+   ],
+   "firstSeen": "2026-12-14"
+  },
+  {
+   "id": "pm-43179373",
+   "type": "paper",
+   "topics": [
+    "crispr"
+   ],
+   "title": "In Vivo Modeling of Neurocristopathy-Associated Mutation Using CRISPR/Cas9 Genome Editing.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179373/",
+   "source": "Methods in molecular biology (Clifton, N.J.)",
+   "date": "2026-12-12",
+   "meta": [
+    "Sunardi M, Ito K, Enomoto H"
+   ],
+   "firstSeen": "2026-12-14"
+  },
+  {
+   "id": "pm-43178352",
+   "type": "paper",
+   "topics": [
+    "mrna"
+   ],
+   "title": "Computational design and molecular dynamics validation of an R8 cell-penetrating multi-epitope mRNA vaccine targeting pancreatic cancer: an integrated immunoinformatics and immune simulation approach.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43178352/",
+   "source": "In silico pharmacology",
+   "date": "2026-12-12",
+   "meta": [
+    "Kassab M"
+   ],
+   "firstSeen": "2026-12-14"
+  },
+  {
+   "id": "pm-43180029",
+   "type": "paper",
+   "topics": [
+    "mrna"
+   ],
+   "title": "Current insights into lipid nanocarriers in the management of hematological cancers.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180029/",
+   "source": "Critical reviews in oncology/hematology",
+   "date": "2026-12-12",
+   "meta": [
+    "Sen S, Dhabe AV, Singh AK et al."
+   ],
+   "firstSeen": "2026-12-14"
   },
   {
    "id": "ct-NCT07067151",
