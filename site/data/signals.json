@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:48:49.746Z",
+ "updated": "2026-12-17T18:29:35.523Z",
  "topics": [
   {
    "id": "glp1",
@@ -60,7 +60,7 @@
   "STAT": {
    "ok": 1,
    "failed": 0,
-   "items": 10,
+   "items": 5,
    "errors": []
   },
   "Fierce Biotech": {
@@ -73,6 +73,890 @@
   }
  },
  "items": [
+  {
+   "id": "ct-NCT06991738",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "177Lu-DOTA-EB-TATE in Adult Patients With Metastatic, Radioactive Iodine Non-Responsive Oncocytic (Hurthle-Cell) Thyroid Cancer",
+   "url": "https://clinicaltrials.gov/study/NCT06991738",
+   "source": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT06991738",
+    "Phase 1/Phase 2",
+    "Not yet recruiting"
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "ct-NCT07993700",
+   "type": "trial",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Quiet Nights, Healthy Hearts: A Feasibility Pilot of Low-Cost Nighttime Noise Interventions",
+   "url": "https://clinicaltrials.gov/study/NCT07993700",
+   "source": "Oregon State University",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07993700",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "ct-NCT07989332",
+   "type": "trial",
+   "topics": [
+    "crispr"
+   ],
+   "title": "A Safety and Efficacy Study of SERP-01 in Adult Patients With Alpha-1 Antitrypsin Deficiency",
+   "url": "https://clinicaltrials.gov/study/NCT07989332",
+   "source": "Serapha Bio, Inc.",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07989332",
+    "Phase 2/Phase 3",
+    "Not yet recruiting"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "ct-NCT05642195",
+   "type": "trial",
+   "topics": [
+    "pharma",
+    "reprogramming"
+   ],
+   "title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
+   "url": "https://clinicaltrials.gov/study/NCT05642195",
+   "source": "National Cancer Institute (NCI)",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT05642195",
+    "Phase 1/Phase 2",
+    "Suspended"
+   ],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "ct-NCT07659782",
+   "type": "trial",
+   "topics": [
+    "oncology"
+   ],
+   "title": "A Phase 2 Study of VS-7375 in Patients With KRAS G12D-Mutated Non-Small Cell Lung Cancer",
+   "url": "https://clinicaltrials.gov/study/NCT07659782",
+   "source": "Verastem, Inc.",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07659782",
+    "Phase 2",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "ct-NCT07889648",
+   "type": "trial",
+   "topics": [
+    "glp1"
+   ],
+   "title": "A Clinical Study to Evaluate the Effects of Enicepatide Versus Tirzepatide in Participants With Type 2 Diabetes and Inadequate Blood Sugar Control on Oral Glucose-Lowering Medications",
+   "url": "https://clinicaltrials.gov/study/NCT07889648",
+   "source": "Hoffmann-La Roche",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07889648",
+    "Phase 3",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "ct-NCT07962188",
+   "type": "trial",
+   "topics": [
+    "pharma"
+   ],
+   "title": "Multiplex8+ Tumor Signatures in Early-Stage Triple-Negative or ER-Low/HER2-Negative Breast Cancer Treated With Neoadjuvant Therapy.",
+   "url": "https://clinicaltrials.gov/study/NCT07962188",
+   "source": "MultiplexDX, s.r.o.",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07962188",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "ct-NCT07701148",
+   "type": "trial",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "HERE: Health Empowerment and Resources After Pregnancy",
+   "url": "https://clinicaltrials.gov/study/NCT07701148",
+   "source": "Boston Medical Center",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07701148",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "id": "ct-NCT07895524",
+   "type": "trial",
+   "topics": [
+    "pharma"
+   ],
+   "title": "A Clinical Trial of MK-8690 in Participants With Rheumatoid Arthritis (MK-8690-004)",
+   "url": "https://clinicaltrials.gov/study/NCT07895524",
+   "source": "Merck Sharp & Dohme LLC",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07895524",
+    "Phase 2",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "ct-NCT07748403",
+   "type": "trial",
+   "topics": [
+    "crispr"
+   ],
+   "title": "A Study of the Safety and Efficacy of Prime Editing (PM577) in Participants With Wilson Disease (WD)",
+   "url": "https://clinicaltrials.gov/study/NCT07748403",
+   "source": "Prime Medicine, Inc.",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07748403",
+    "Phase 1/Phase 2",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "ct-NCT06534411",
+   "type": "trial",
+   "topics": [
+    "glp1"
+   ],
+   "title": "A Research Study to See How Much CagriSema Lowers Blood Sugar and Body Weight Compared to Tirzepatide in People With Type 2 Diabetes Treated With Metformin, SGLT2 Inhibitor or Both",
+   "url": "https://clinicaltrials.gov/study/NCT06534411",
+   "source": "Novo Nordisk A/S",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT06534411",
+    "Phase 3",
+    "Completed"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT08001422",
+   "type": "trial",
+   "topics": [
+    "glp1"
+   ],
+   "title": "A Study Evaluating Efficacy and Safety of Switching From Tirzepatide to Zovaglutide in Overweight or Obese Adults Participants (HORIZON-SWITCH-TZ)",
+   "url": "https://clinicaltrials.gov/study/NCT08001422",
+   "source": "Beijing QL Biopharmaceutical Co.,Ltd",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT08001422",
+    "Phase 2",
+    "Not yet recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07817251",
+   "type": "trial",
+   "topics": [
+    "glp1"
+   ],
+   "title": "Research Study on How People With Type 2 Diabetes Tolerate Switching From Semaglutide to Cagrisema",
+   "url": "https://clinicaltrials.gov/study/NCT07817251",
+   "source": "Novo Nordisk A/S",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07817251",
+    "Phase 3",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07282613",
+   "type": "trial",
+   "topics": [
+    "glp1"
+   ],
+   "title": "A Research Study to See How Much CagriSema Lowers Blood Sugar and Body Weight Compared to Placebo in Children and Adolescents With Type 2 Diabetes",
+   "url": "https://clinicaltrials.gov/study/NCT07282613",
+   "source": "Novo Nordisk A/S",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07282613",
+    "Phase 3",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07011667",
+   "type": "trial",
+   "topics": [
+    "glp1"
+   ],
+   "title": "A Research Study to Look at How Well CagriSema Helps People Living With Obesity Lose Weight and Maintain Weight Loss in the Long-term",
+   "url": "https://clinicaltrials.gov/study/NCT07011667",
+   "source": "Novo Nordisk A/S",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07011667",
+    "Phase 3",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT05567796",
+   "type": "trial",
+   "topics": [
+    "glp1"
+   ],
+   "title": "A Research Study to See How Well CagriSema Helps People With Excess Body Weight Lose Weight",
+   "url": "https://clinicaltrials.gov/study/NCT05567796",
+   "source": "Novo Nordisk A/S",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT05567796",
+    "Phase 3",
+    "Completed"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07597018",
+   "type": "trial",
+   "topics": [
+    "glp1"
+   ],
+   "title": "A Research Study to Compare Blood Levels of Cagrilintide After Multiple Doses of Different Versions of Cagrilintide in Adults With Overweight or Obesity",
+   "url": "https://clinicaltrials.gov/study/NCT07597018",
+   "source": "Novo Nordisk A/S",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07597018",
+    "Phase 1",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT08001721",
+   "type": "trial",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "A Study to Evaluate the Efficacy and Safety of Sasineprocel in Participants With Parkinson's Disease",
+   "url": "https://clinicaltrials.gov/study/NCT08001721",
+   "source": "Aspen Neuroscience",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT08001721",
+    "Phase 3",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "pm-43202073",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Esophageal squamous cell carcinoma coexisting with chronic myeloid leukemia harboring BCR::ABL1 (p210) and JAK2 V617F mutations, with a tendency toward crisis following immune checkpoint inhibitor therapy: A case report.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43202073/",
+   "source": "Oncology letters",
+   "date": "2026-12-17",
+   "meta": [
+    "Zhang N, Yang H, Liu Y"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT04288726",
+   "type": "trial",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Allogeneic CD30.CAR-EBVSTs in Patients With Relapsed or Refractory CD30-Positive Lymphomas",
+   "url": "https://clinicaltrials.gov/study/NCT04288726",
+   "source": "Baylor College of Medicine",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT04288726",
+    "Phase 1",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT05776160",
+   "type": "trial",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Expanded Access Study for the Treatment of Patients With Commercially Out-of-Specification Axicabtagene Ciloleucel",
+   "url": "https://clinicaltrials.gov/study/NCT05776160",
+   "source": "Kite, A Gilead Company",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT05776160",
+    "Available"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07174843",
+   "type": "trial",
+   "topics": [
+    "oncology",
+    "pharma"
+   ],
+   "title": "An Exploratory Study of CD19/CD22/BCMA CAR-T Cells (BZE2204) in Subjects With Relapsed or Refractory Autoimmune Diseases",
+   "url": "https://clinicaltrials.gov/study/NCT07174843",
+   "source": "Shanghai Cell Therapy Group Co.,Ltd",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07174843",
+    "Early Phase 1",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07100873",
+   "type": "trial",
+   "topics": [
+    "oncology"
+   ],
+   "title": "A Phase 1 Study of ADI-001 in Rheumatoid Arthritis",
+   "url": "https://clinicaltrials.gov/study/NCT07100873",
+   "source": "Adicet Therapeutics",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07100873",
+    "Phase 1",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT06189157",
+   "type": "trial",
+   "topics": [
+    "oncology"
+   ],
+   "title": "MB-CART19.1 in Refractory SLE",
+   "url": "https://clinicaltrials.gov/study/NCT06189157",
+   "source": "Miltenyi Biomedicine GmbH",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT06189157",
+    "Phase 1/Phase 2",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07200089",
+   "type": "trial",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Recombinant Human IL-7 (NT-I7) in Relapsed/Refractory Multiple Myeloma Following BCMA CAR-T Therapy (Cilta-cel)",
+   "url": "https://clinicaltrials.gov/study/NCT07200089",
+   "source": "Washington University School of Medicine",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07200089",
+    "Phase 1",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT04795882",
+   "type": "trial",
+   "topics": [
+    "oncology"
+   ],
+   "title": "A New Study Evaluating the Activity of Modular CAR T for mYeloma",
+   "url": "https://clinicaltrials.gov/study/NCT04795882",
+   "source": "University College, London",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT04795882",
+    "Phase 1",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07829653",
+   "type": "trial",
+   "topics": [
+    "pharma"
+   ],
+   "title": "A Study to Confirm if Fezolinetant Helps to Reduce Hot Flashes in Indian Women Going Through Menopause",
+   "url": "https://clinicaltrials.gov/study/NCT07829653",
+   "source": "Astellas Pharma Inc",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07829653",
+    "Phase 3",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT05648214",
+   "type": "trial",
+   "topics": [
+    "pharma"
+   ],
+   "title": "A Trial to Learn if ALN-PNP is Safe and Well Tolerated in Healthy Adults and Adult Participants With Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD)",
+   "url": "https://clinicaltrials.gov/study/NCT05648214",
+   "source": "Regeneron Pharmaceuticals",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT05648214",
+    "Phase 1/Phase 2",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT08000603",
+   "type": "trial",
+   "topics": [
+    "pharma"
+   ],
+   "title": "A Study of MRG007 Versus Investigator's Choice Treatment in Patients With Advanced Solid Tumors",
+   "url": "https://clinicaltrials.gov/study/NCT08000603",
+   "source": "Lepu Biopharma Co., Ltd.",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT08000603",
+    "Phase 3",
+    "Not yet recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07211633",
+   "type": "trial",
+   "topics": [
+    "pharma"
+   ],
+   "title": "A Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety, Radiological and Clinical Effects of Subcutaneous Ublituximab in Participants With Relapsing Multiple Sclerosis (RMS)",
+   "url": "https://clinicaltrials.gov/study/NCT07211633",
+   "source": "TG Therapeutics, Inc.",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07211633",
+    "Phase 3",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07849725",
+   "type": "trial",
+   "topics": [
+    "pharma"
+   ],
+   "title": "Adaptation, Implementation, and Validation of an Innovative eHealth System for the Self-management, Monitoring, and Specialized Remote Medical Care of Patients With Diabetes in the Municipalities of Palermo (Huila) and Suárez (Cauca).",
+   "url": "https://clinicaltrials.gov/study/NCT07849725",
+   "source": "Universidad Antonio Nariño",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07849725",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07887347",
+   "type": "trial",
+   "topics": [
+    "crispr"
+   ],
+   "title": "A Study of the Safety and Efficacy of Prime Editing (PM647a) in Participants With Alpha-1 Antitrypsin Deficiency",
+   "url": "https://clinicaltrials.gov/study/NCT07887347",
+   "source": "Prime Medicine, Inc.",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07887347",
+    "Phase 1/Phase 2",
+    "Not yet recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07226622",
+   "type": "trial",
+   "topics": [
+    "crispr"
+   ],
+   "title": "Prescreening Study to Identify Potential Wilson Disease Participants for Gene-Editing Clinical Trial",
+   "url": "https://clinicaltrials.gov/study/NCT07226622",
+   "source": "Prime Medicine, Inc.",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07226622",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07738107",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "ATR 1072 in Participants With PRKAG2 Syndrome",
+   "url": "https://clinicaltrials.gov/study/NCT07738107",
+   "source": "Atrium Therapeutics",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07738107",
+    "Phase 1/Phase 2",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT06948084",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "Testing the Investigational Medication Combination of Daratumumab and Teclistamab Compared to the Usual Treatment (Daratumumab, Pomalidomide, Dexamethasone or Daratumumab, Carfilzomib, Dexamethasone) for Patients With High-risk Multiple Myeloma Refractory or in First Relapse",
+   "url": "https://clinicaltrials.gov/study/NCT06948084",
+   "source": "National Cancer Institute (NCI)",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT06948084",
+    "Phase 2",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07340476",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "A Study to Evaluate the PK Similarity of AK112 in Healthy Chinese Male Subjects",
+   "url": "https://clinicaltrials.gov/study/NCT07340476",
+   "source": "Akeso",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07340476",
+    "Phase 1",
+    "Completed"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT06642792",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "A Study of AK129 With or Without AK117 in PD(L)1-refractory Classic Hodgkin Lymphoma",
+   "url": "https://clinicaltrials.gov/study/NCT06642792",
+   "source": "Akeso",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT06642792",
+    "Phase 1/Phase 2",
+    "Completed"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07563829",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "NPX372, a B7-H7:CD3 Bispecific Antibody, in Selected Solid Tumor Malignancies",
+   "url": "https://clinicaltrials.gov/study/NCT07563829",
+   "source": "NextPoint Therapeutics, Inc.",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07563829",
+    "Phase 1",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07597629",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "A Clinical Study of SYS6023 Combination Therapy for Advanced Breast Cancer",
+   "url": "https://clinicaltrials.gov/study/NCT07597629",
+   "source": "CSPC Megalith Biopharmaceutical Co.,Ltd.",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07597629",
+    "Phase 2",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07144280",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "A Study to Learn About the Study Medicine Called PF-08046054/SGN-PDL1V Versus Docetaxel in Adult Participants With Previously-Treated Programmed Cell Death Ligand 1 (PD-L1) Positive Non-Small-Cell Lung Cancer (NSCLC)",
+   "url": "https://clinicaltrials.gov/study/NCT07144280",
+   "source": "Pfizer",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07144280",
+    "Phase 3",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07316361",
+   "type": "trial",
+   "topics": [
+    "mrna"
+   ],
+   "title": "GYNORYLAQ™-VLINIVAL™: Ψ-Guided Personalized Neoantigen Peptide Vaccine for High-Risk Endometrial Cancer",
+   "url": "https://clinicaltrials.gov/study/NCT07316361",
+   "source": "Biogenea Pharmaceuticals Ltd.",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07316361",
+    "Early Phase 1",
+    "Enrolling by invitation"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07077616",
+   "type": "trial",
+   "topics": [
+    "mrna"
+   ],
+   "title": "Clinical Study for the Safety and Therapeutic Efficacy of the AI-QMMM Designed TamavaqTM Personalised Vaccine in Patients With Newly Diagnosed Glioma.",
+   "url": "https://clinicaltrials.gov/study/NCT07077616",
+   "source": "Biogenea Pharmaceuticals Ltd.",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07077616",
+    "Early Phase 1",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07328087",
+   "type": "trial",
+   "topics": [
+    "mrna"
+   ],
+   "title": "COLONYVAQ™, a Quantum-Classical Guided Personalized Neoantigen Vaccine for MSS Stage III Colorectal Cancer",
+   "url": "https://clinicaltrials.gov/study/NCT07328087",
+   "source": "Biogenea Pharmaceuticals Ltd.",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07328087",
+    "Early Phase 1",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07285434",
+   "type": "trial",
+   "topics": [
+    "mrna"
+   ],
+   "title": "Clinical Study of the Therapeutic Effectiveness of In-silico-Designed, Machine Learning Inspired, and Quantum-molecularly Coupled Personalized Neoantigenic Vaccines Microlyvaq™ in Patients With Advanced Non-small Cell Lung Cancer",
+   "url": "https://clinicaltrials.gov/study/NCT07285434",
+   "source": "Biogenea Pharmaceuticals Ltd.",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07285434",
+    "Early Phase 1",
+    "Enrolling by invitation"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "pm-43203138",
+   "type": "paper",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Detecting Hypomania in Depressive States Using a Novel Gamma-Stimulated Heart Rate Variability Index for Central Autonomic Activity.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43203138/",
+   "source": "Bipolar disorders",
+   "date": "2026-12-17",
+   "meta": [
+    "Yanagi M, Iwasaki T, Ichikawa O et al."
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT06053268",
+   "type": "trial",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Mindfulness Interventions to Improve Health Activation, Coping, and Stress Among Childhood Cancer Survivors",
+   "url": "https://clinicaltrials.gov/study/NCT06053268",
+   "source": "St. Jude Children's Research Hospital",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT06053268",
+    "Completed"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT08000161",
+   "type": "trial",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "A Study to Evaluate the Pharmacokinetics/Pharmacodynamics, and Safety of KL0011034 Injection Following Single Administration in Healthy Non-Elderly and Elderly Trial Participants",
+   "url": "https://clinicaltrials.gov/study/NCT08000161",
+   "source": "The Third Xiangya Hospital of Central South University",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT08000161",
+    "Phase 1",
+    "Not yet recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07420023",
+   "type": "trial",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "The Satiety Control Optimization by Nutritional Enhancement Study",
+   "url": "https://clinicaltrials.gov/study/NCT07420023",
+   "source": "University College Cork",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07420023",
+    "Completed"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT07812233",
+   "type": "trial",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Heart Rate Variability Biofeedback for Anxiety in Autistic Youth",
+   "url": "https://clinicaltrials.gov/study/NCT07812233",
+   "source": "Massachusetts General Hospital",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT07812233",
+    "Phase 2",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ct-NCT08001734",
+   "type": "trial",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "SmartStart: A Digitally-enhanced Diabetes Self-Management Education and Support (DSMES)",
+   "url": "https://clinicaltrials.gov/study/NCT08001734",
+   "source": "Arizona State University",
+   "date": "2026-12-17",
+   "meta": [
+    "NCT08001734",
+    "Not yet recruiting"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "nw-https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+   "type": "news",
+   "topics": [
+    "oncology",
+    "mrna"
+   ],
+   "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+   "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-17",
+   "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/AOckwKBJxzE0cNYHlyISlZFWLdLjzh0BcDccBaVbRWc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9tcm5hLWNhbmNlci12YWNjaW5lcy5qcGc=.webp\"/></div></figure><p>News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma &mdash; and added billions to both compani",
+   "meta": [],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "nw-https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials/",
+   "type": "news",
+   "topics": [
+    "oncology",
+    "mrna"
+   ],
+   "title": "STAT+: Pharmalittle: We’re reading about mRNA cancer vaccine results, betting on clinical trials, and more",
+   "url": "https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials/",
+   "source": "STAT",
+   "date": "2026-12-17",
+   "summary": "Merck and Moderna said their mRNA cancer vaccine has shown preliminary efficacy against a form of bladder cancer",
+   "meta": [],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "nw-https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
+   "type": "news",
+   "topics": [
+    "oncology",
+    "mrna"
+   ],
+   "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+   "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
+   "source": "STAT",
+   "date": "2026-12-17",
+   "summary": "Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 results in melanoma has also shown preliminary efficacy against a form of bladder cancer.",
+   "meta": [],
+   "firstSeen": "2026-12-17"
+  },
   {
    "id": "ct-NCT07908524",
    "type": "trial",
@@ -900,6 +1784,66 @@
    "firstSeen": "2026-12-16"
   },
   {
+   "id": "pm-43199339",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "The cytoplasmic lattice: central hub of early development.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199339/",
+   "source": "Trends in cell biology",
+   "date": "2026-12-16",
+   "meta": [
+    "Giaccari C, Pagano A, D'Angelo E et al."
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "pm-43197068",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "Microbial metabolites and epigenetic regulation in hypoxia-associated pulmonary hypertension: evidence, mechanisms, and therapeutic hypotheses.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43197068/",
+   "source": "Molecular biology reports",
+   "date": "2026-12-16",
+   "meta": [
+    "Wei H, Li Z, Wang Y et al."
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "pm-43198628",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Beyond dermatomyositis: The expanding clinical and biological Spectrum of anti-MDA5 syndrome.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198628/",
+   "source": "Autoimmunity reviews",
+   "date": "2026-12-16",
+   "meta": [
+    "Kőhalmi E, Bodoki M, Nagy-Vincze M et al."
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "pm-43199034",
+   "type": "paper",
+   "topics": [
+    "crispr"
+   ],
+   "title": "NIR-gated CRISPR/Cas12a platform based on titanium carbide MXene for amplified miRNA imaging in living cells and mice.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199034/",
+   "source": "Analytica chimica acta",
+   "date": "2026-12-16",
+   "meta": [
+    "Wang S, Yang X, Wang Z et al."
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "ct-NCT07067151",
    "type": "trial",
    "topics": [
@@ -999,23 +1943,6 @@
     "Not yet recruiting"
    ],
    "firstSeen": "2026-12-03"
-  },
-  {
-   "id": "ct-NCT06991738",
-   "type": "trial",
-   "topics": [
-    "biologics"
-   ],
-   "title": "177Lu-DOTA-EB-TATE in Adult Patients With Metastatic, Radioactive Iodine Non-Responsive Oncocytic (Hurthle-Cell) Thyroid Cancer",
-   "url": "https://clinicaltrials.gov/study/NCT06991738",
-   "source": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
-   "date": "2026-12-15",
-   "meta": [
-    "NCT06991738",
-    "Phase 1/Phase 2",
-    "Not yet recruiting"
-   ],
-   "firstSeen": "2026-11-30"
   },
   {
    "id": "ct-NCT07980947",
@@ -1660,22 +2587,6 @@
    "firstSeen": "2026-12-16"
   },
   {
-   "id": "ct-NCT07993700",
-   "type": "trial",
-   "topics": [
-    "biohacking"
-   ],
-   "title": "Quiet Nights, Healthy Hearts: A Feasibility Pilot of Low-Cost Nighttime Noise Interventions",
-   "url": "https://clinicaltrials.gov/study/NCT07993700",
-   "source": "Oregon State University",
-   "date": "2026-12-15",
-   "meta": [
-    "NCT07993700",
-    "Not yet recruiting"
-   ],
-   "firstSeen": "2026-12-16"
-  },
-  {
    "id": "ct-NCT07515677",
    "type": "trial",
    "topics": [
@@ -1915,6 +2826,21 @@
     "Not yet recruiting"
    ],
    "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "pm-43193796",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Intrinsic capacity tracks DNA methylation clocks of biological ageing and is modifiable by omega-3 supplementation: a geroscience-anchored secondary analysis of the DO-HEALTH 2×2×2 factorial randomised controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43193796/",
+   "source": "GeroScience",
+   "date": "2026-12-15",
+   "meta": [
+    "Wieczorek M, Ryan J, Orav EJ et al."
+   ],
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "ct-NCT07902921",
@@ -3423,23 +4349,6 @@
    "firstSeen": "2026-12-12"
   },
   {
-   "id": "ct-NCT07989332",
-   "type": "trial",
-   "topics": [
-    "crispr"
-   ],
-   "title": "An Open-label, Single-dose Safety and Efficacy Study of SERP-01 in Adult Patients With Alpha-1 Antitrypsin Deficiency",
-   "url": "https://clinicaltrials.gov/study/NCT07989332",
-   "source": "Serapha Bio, Inc.",
-   "date": "2026-12-11",
-   "meta": [
-    "NCT07989332",
-    "Phase 2/Phase 3",
-    "Not yet recruiting"
-   ],
-   "firstSeen": "2026-12-12"
-  },
-  {
    "id": "pm-43170883",
    "type": "paper",
    "topics": [
@@ -3808,23 +4717,6 @@
    "firstSeen": "2026-12-10"
   },
   {
-   "id": "ct-NCT05642195",
-   "type": "trial",
-   "topics": [
-    "pharma"
-   ],
-   "title": "Evaluation of a Cancer Lysate Vaccine and Montanide (Registered Trademark) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 as Adjuvant Therapy for PD-L1 Negative Non-Small Cell Lung Cancer",
-   "url": "https://clinicaltrials.gov/study/NCT05642195",
-   "source": "National Cancer Institute (NCI)",
-   "date": "2026-12-10",
-   "meta": [
-    "NCT05642195",
-    "Phase 1/Phase 2",
-    "Suspended"
-   ],
-   "firstSeen": "2026-12-04"
-  },
-  {
    "id": "ct-NCT05675410",
    "type": "trial",
    "topics": [
@@ -4133,23 +5025,6 @@
    "meta": [
     "NCT07944092",
     "Phase 1/Phase 2",
-    "Recruiting"
-   ],
-   "firstSeen": "2026-12-11"
-  },
-  {
-   "id": "ct-NCT07659782",
-   "type": "trial",
-   "topics": [
-    "oncology"
-   ],
-   "title": "A Phase 2 Study of VS-7375 in Patients With KRAS G12D-Mutated Non-Small Cell Lung Cancer",
-   "url": "https://clinicaltrials.gov/study/NCT07659782",
-   "source": "Verastem, Inc.",
-   "date": "2026-12-10",
-   "meta": [
-    "NCT07659782",
-    "Phase 2",
     "Recruiting"
    ],
    "firstSeen": "2026-12-11"
@@ -6834,6 +7709,21 @@
    "firstSeen": "2026-12-09"
   },
   {
+   "id": "pm-43148812",
+   "type": "paper",
+   "topics": [
+    "biologics"
+   ],
+   "title": "Characterizing the bystander effect: Insights into sacituzumab govitecan's target-independent mechanism of action.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148812/",
+   "source": "European journal of pharmacology",
+   "date": "2026-12-07",
+   "meta": [
+    "Dutta S, Endo Y, Wu WJ"
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "pm-43144362",
    "type": "paper",
    "topics": [
@@ -6984,23 +7874,6 @@
    "date": "2026-12-04",
    "meta": [
     "NCT07817875",
-    "Phase 3",
-    "Recruiting"
-   ],
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "ct-NCT07889648",
-   "type": "trial",
-   "topics": [
-    "glp1"
-   ],
-   "title": "A Clinical Study to Evaluate the Effects of Enicepatide Versus Tirzepatide in Participants With Type 2 Diabetes and Inadequate Blood Sugar Control on Oral Glucose-Lowering Medications",
-   "url": "https://clinicaltrials.gov/study/NCT07889648",
-   "source": "Hoffmann-La Roche",
-   "date": "2026-12-04",
-   "meta": [
-    "NCT07889648",
     "Phase 3",
     "Recruiting"
    ],
@@ -7252,22 +8125,6 @@
    "meta": [
     "NCT04861571",
     "Active not recruiting"
-   ],
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "ct-NCT07962188",
-   "type": "trial",
-   "topics": [
-    "pharma"
-   ],
-   "title": "Multiplex8+ Tumor Signatures in Early-Stage Triple-Negative or ER-Low/HER2-Negative Breast Cancer Treated With Neoadjuvant Therapy.",
-   "url": "https://clinicaltrials.gov/study/NCT07962188",
-   "source": "MultiplexDX, s.r.o.",
-   "date": "2026-12-04",
-   "meta": [
-    "NCT07962188",
-    "Recruiting"
    ],
    "firstSeen": "2026-12-04"
   },
@@ -8345,22 +9202,6 @@
    "meta": [
     "NCT05991609",
     "Active not recruiting"
-   ],
-   "firstSeen": "2026-12-03"
-  },
-  {
-   "id": "ct-NCT07701148",
-   "type": "trial",
-   "topics": [
-    "biohacking"
-   ],
-   "title": "HERE: Health Empowerment and Resources After Pregnancy",
-   "url": "https://clinicaltrials.gov/study/NCT07701148",
-   "source": "Boston Medical Center",
-   "date": "2026-12-03",
-   "meta": [
-    "NCT07701148",
-    "Recruiting"
    ],
    "firstSeen": "2026-12-03"
   },
@@ -9463,23 +10304,6 @@
    "firstSeen": "2026-12-02"
   },
   {
-   "id": "ct-NCT07895524",
-   "type": "trial",
-   "topics": [
-    "pharma"
-   ],
-   "title": "A Clinical Trial of MK-8690 in Participants With Rheumatoid Arthritis (MK-8690-004)",
-   "url": "https://clinicaltrials.gov/study/NCT07895524",
-   "source": "Merck Sharp & Dohme LLC",
-   "date": "2026-12-01",
-   "meta": [
-    "NCT07895524",
-    "Phase 2",
-    "Recruiting"
-   ],
-   "firstSeen": "2026-12-02"
-  },
-  {
    "id": "ct-NCT07550894",
    "type": "trial",
    "topics": [
@@ -10358,23 +11182,6 @@
    "firstSeen": "2026-11-30"
   },
   {
-   "id": "ct-NCT07748403",
-   "type": "trial",
-   "topics": [
-    "crispr"
-   ],
-   "title": "A Study of the Safety and Efficacy of Prime Editing (PM577) in Participants With Wilson Disease (WD)",
-   "url": "https://clinicaltrials.gov/study/NCT07748403",
-   "source": "Prime Medicine, Inc.",
-   "date": "2026-11-30",
-   "meta": [
-    "NCT07748403",
-    "Phase 1/Phase 2",
-    "Recruiting"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
    "id": "ct-NCT07273812",
    "type": "trial",
    "topics": [
@@ -10787,6 +11594,21 @@
     "Duan M, Long Z, Xu G et al."
    ],
    "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "pm-43112953",
+   "type": "paper",
+   "topics": [
+    "biologics"
+   ],
+   "title": "T cell cytotoxicity in human solid malignancies via CD155 targeting.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43112953/",
+   "source": "European journal of pharmacology",
+   "date": "2026-11-30",
+   "meta": [
+    "Wang K, Ma L, Ge J et al."
+   ],
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "pm-43106752",
@@ -11382,6 +12204,21 @@
    "firstSeen": "2026-12-16"
   },
   {
+   "id": "pm-43085598",
+   "type": "paper",
+   "topics": [
+    "biologics"
+   ],
+   "title": "Developing an optimal reporter potency assay for anti-CD3 × CD20 bispecific therapeutic antibodies.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085598/",
+   "source": "International journal of pharmaceutics",
+   "date": "2026-11-25",
+   "meta": [
+    "Anbaei P, Zhang Y, Ramkhalawan D et al."
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "pm-43078670",
    "type": "paper",
    "topics": [
@@ -11727,6 +12564,36 @@
    "firstSeen": "2026-11-30"
   },
   {
+   "id": "pm-43067507",
+   "type": "paper",
+   "topics": [
+    "glp1"
+   ],
+   "title": "Compatibility-governed spatiotemporal release of amphiphilic peptides from PLGA microspheres.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43067507/",
+   "source": "International journal of pharmaceutics",
+   "date": "2026-11-21",
+   "meta": [
+    "Sui D, Qin Y, Na X et al."
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "pm-43067506",
+   "type": "paper",
+   "topics": [
+    "crispr"
+   ],
+   "title": "Precision drug delivery for ulcerative colitis: engineering the colonic microenvironment for site-specific and responsive therapy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43067506/",
+   "source": "International journal of pharmaceutics",
+   "date": "2026-11-21",
+   "meta": [
+    "Sahu PK, Jain P, Sharma S et al."
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "pm-43062599",
    "type": "paper",
    "topics": [
@@ -12020,6 +12887,21 @@
     "Wei J, Tian Y, Song L et al."
    ],
    "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "pm-43057595",
+   "type": "paper",
+   "topics": [
+    "crispr"
+   ],
+   "title": "Inhaled biologics: A paradigm shift in drug delivery for proteins, vaccines, and gene-based therapeutics.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43057595/",
+   "source": "International journal of pharmaceutics",
+   "date": "2026-11-19",
+   "meta": [
+    "Chamiyal A, Bonde S"
+   ],
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "pm-43052671",
