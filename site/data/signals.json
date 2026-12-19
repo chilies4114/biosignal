@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:10:31.774Z",
+ "updated": "2026-12-19T17:40:59.061Z",
  "topics": [
   {
    "id": "glp1",
@@ -60,7 +60,7 @@
   "STAT": {
    "ok": 1,
    "failed": 0,
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "Fierce Biotech": {
@@ -73,6 +73,21 @@
   }
  },
  "items": [
+  {
+   "id": "pm-43213322",
+   "type": "paper",
+   "topics": [
+    "glp1"
+   ],
+   "title": "Role of Liraglutide on Vascular Perfusion and Cardiac Function in Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213322/",
+   "source": "Endocrinology, diabetes & metabolism",
+   "date": "2026-12-19",
+   "meta": [
+    "Habib V, Masaud MS, Waseem MU et al."
+   ],
+   "firstSeen": "2026-12-19"
+  },
   {
    "id": "ct-NCT07174843",
    "type": "trial",
@@ -823,6 +838,126 @@
    "summary": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion.",
    "meta": [],
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "pm-43212063",
+   "type": "paper",
+   "topics": [
+    "glp1"
+   ],
+   "title": "Muscle Mass Loss and Body Composition Changes With GLP-1 Receptor Agonist Therapy: Evidence From DXA and MRI Studies.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212063/",
+   "source": "Clinical obesity",
+   "date": "2026-12-18",
+   "meta": [
+    "Urbina J, Davis G, Spurbeck N et al."
+   ],
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "pm-43211929",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Oral tissues and the hallmarks of aging: a narrative review of mechanistic interactions in geroscience.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211929/",
+   "source": "Ageing research reviews",
+   "date": "2026-12-18",
+   "meta": [
+    "Santana PMA, Rolland Y, Lucas A et al."
+   ],
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "pm-43211633",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "First-in-class positron emission tomography tracer for in vivo imaging of senescence.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211633/",
+   "source": "Cell",
+   "date": "2026-12-18",
+   "meta": [
+    "Cotton J, Reche-Perez FJ, Zhou B et al."
+   ],
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "pm-43210896",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Rapamycin enhances aged skeletal progenitors with sex-dependent skeletal effects.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210896/",
+   "source": "Science advances",
+   "date": "2026-12-18",
+   "meta": [
+    "Morgani SM, Leclerc K, Pack G et al."
+   ],
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "pm-43212173",
+   "type": "paper",
+   "topics": [
+    "pharma"
+   ],
+   "title": "Early patient and family caregiver experiences with initiating modulator therapy for cystic fibrosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212173/",
+   "source": "Journal of cystic fibrosis : official journal of the European Cystic Fibrosis Society",
+   "date": "2026-12-18",
+   "meta": [
+    "Canter KS, Deatrick J, Renner K et al."
+   ],
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "pm-43211113",
+   "type": "paper",
+   "topics": [
+    "pharma"
+   ],
+   "title": "At the forefront of innovation: therapeutic advances in Synovial sarcoma.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211113/",
+   "source": "Expert opinion on investigational drugs",
+   "date": "2026-12-18",
+   "meta": [
+    "Hurley RM, Crane JN, Laetsch TW"
+   ],
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "pm-43212557",
+   "type": "paper",
+   "topics": [
+    "mrna"
+   ],
+   "title": "Engineering mRNA therapeutics to overcome multilayered tumor immune evasion.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212557/",
+   "source": "Journal of experimental & clinical cancer research : CR",
+   "date": "2026-12-18",
+   "meta": [
+    "Wen J, Tao W, Zhou X"
+   ],
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "pm-43211344",
+   "type": "paper",
+   "topics": [
+    "mrna"
+   ],
+   "title": "Advances in HBV vaccine development: implications for hepatocellular carcinoma prevention.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211344/",
+   "source": "Vaccine",
+   "date": "2026-12-18",
+   "meta": [
+    "Maepa MB, Samudh N, Neves K et al."
+   ],
+   "firstSeen": "2026-12-19"
   },
   {
    "id": "ct-NCT06991738",
@@ -14494,21 +14629,6 @@
    "date": "2026-11-04",
    "meta": [
     "Chen Q, Yang S, Yu H et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-42973270",
-   "type": "paper",
-   "topics": [
-    "mrna"
-   ],
-   "title": "Modeling the cost-effectiveness of NVX-CoV2705 and the public health impact of vaccination for the prevention of seasonal COVID-19 in the US.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42973270/",
-   "source": "Expert review of vaccines",
-   "date": "2026-11-03",
-   "meta": [
-    "Fox L, Paret K, Neary MP et al."
    ],
    "firstSeen": "2026-11-30"
   }
