@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:40:59.061Z",
+ "updated": "2026-12-20T17:49:45.785Z",
  "topics": [
   {
    "id": "glp1",
@@ -74,6 +74,66 @@
  },
  "items": [
   {
+   "id": "pm-43217435",
+   "type": "paper",
+   "topics": [
+    "glp1"
+   ],
+   "title": "Glucagon-like peptide-1 (GLP-1) based therapy and pharmacoequity in cardiovascular care: Disparities across a measurable treatment cascade.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43217435/",
+   "source": "American heart journal plus : cardiology research and practice",
+   "date": "2026-12-20",
+   "meta": [
+    "Parvathaneni A, Asafu-Adjaye D, Ferdinand KC"
+   ],
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "pm-43216979",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Gut microbiome modulation of immune checkpoint inhibitor response in urothelial and renal cell carcinoma.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216979/",
+   "source": "Current opinion in urology",
+   "date": "2026-12-20",
+   "meta": [
+    "Lübbersmeyer F, Miszczyk M, Bret D et al."
+   ],
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "pm-43217391",
+   "type": "paper",
+   "topics": [
+    "crispr"
+   ],
+   "title": "Cas9 immunogenicity and translational implications for CRISPR-Cas9- mediated gene therapy interventions.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43217391/",
+   "source": "Molecular therapy. Nucleic acids",
+   "date": "2026-12-20",
+   "meta": [
+    "Arthur BB, Gibson JR, Mehlem RT et al."
+   ],
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "pm-43217055",
+   "type": "paper",
+   "topics": [
+    "crispr"
+   ],
+   "title": "MicroRNA (miRNA) dysregulation in virus-associated cancers: From molecular mechanisms to therapeutic breakthroughs.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43217055/",
+   "source": "Cancer pathogenesis and therapy",
+   "date": "2026-12-20",
+   "meta": [
+    "Khan YS, Farhana A, Kuddus M et al."
+   ],
+   "firstSeen": "2026-12-20"
+  },
+  {
    "id": "pm-43213322",
    "type": "paper",
    "topics": [
@@ -87,6 +147,127 @@
     "Habib V, Masaud MS, Waseem MU et al."
    ],
    "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "pm-43216716",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "The Senescence-Mitochondrial Dysfunction Axis in Cardio-Oncology: Mechanisms and Translational Opportunities.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216716/",
+   "source": "Ageing research reviews",
+   "date": "2026-12-19",
+   "meta": [
+    "Zhang X, Shi S, Chai R et al."
+   ],
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "pm-43216077",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Cellular senescence in cervical cancer: a bibliometric analysis and mechanistic integration of HPV-driven carcinogenesis, therapeutic resistance, and senescence-targeting strategies.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216077/",
+   "source": "Medical oncology (Northwood, London, England)",
+   "date": "2026-12-19",
+   "meta": [
+    "Haibier A, Saimi Z, Aireti A et al."
+   ],
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "pm-43216060",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "Chemotherapy-Induced gene dysregulation and its association with endocrine and metabolic late effects in pediatric cancer survivors: a bioinformatics-based review.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216060/",
+   "source": "Medical oncology (Northwood, London, England)",
+   "date": "2026-12-19",
+   "meta": [
+    "Bollineni R, Mangu K, Kour B"
+   ],
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "pm-43214676",
+   "type": "paper",
+   "topics": [
+    "oncology",
+    "crispr"
+   ],
+   "title": "Chimeric antigen receptor macrophages: Basic mechanisms and cutting-edge advances in multidisease therapy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214676/",
+   "source": "Bioactive materials",
+   "date": "2026-12-19",
+   "meta": [
+    "Li J, Mao R, Ye Z et al."
+   ],
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "pm-43214400",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "CD109 downregulation in melanoma attenuates responses to immune checkpoint inhibitors by inducing resistance to tumor-infiltrating lymphocytes during the effector phase.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214400/",
+   "source": "JID innovations : skin science from molecules to population health",
+   "date": "2026-12-19",
+   "meta": [
+    "Saeki Y, Kawashima S, Aoyama K et al."
+   ],
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "pm-43216083",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "African ancestry and the prostate cancer immune microenvironment: evidence, mechanistic hypotheses, and implications for immunotherapy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216083/",
+   "source": "Medical oncology (Northwood, London, England)",
+   "date": "2026-12-19",
+   "meta": [
+    "Ebrahim NAA, Farghaly TA, Masaret GS et al."
+   ],
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "pm-43215067",
+   "type": "paper",
+   "topics": [
+    "crispr"
+   ],
+   "title": "Emerging molecular targets in neuropharmacology: From synaptic modulation to precision therapeutics.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43215067/",
+   "source": "Indian journal of pharmacology",
+   "date": "2026-12-19",
+   "meta": [
+    "Teli SM, Biradar S, Mallinath P et al."
+   ],
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "pm-43216062",
+   "type": "paper",
+   "topics": [
+    "mrna"
+   ],
+   "title": "Direct injection into secondary lymphoid organs as a nonconventional strategy to enhance cancer vaccine potency.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216062/",
+   "source": "Medical oncology (Northwood, London, England)",
+   "date": "2026-12-19",
+   "meta": [
+    "Martínez-Zarco BA, Domínguez-Romero AN, Gevorkian G et al."
+   ],
+   "firstSeen": "2026-12-20"
   },
   {
    "id": "ct-NCT07174843",
@@ -2762,7 +2943,7 @@
    "topics": [
     "oncology"
    ],
-   "title": "Beyond dermatomyositis: The expanding clinical and biological Spectrum of anti-MDA5 syndrome.",
+   "title": "Beyond dermatomyositis: The expanding clinical and biological spectrum of anti-MDA5 syndrome.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43198628/",
    "source": "Autoimmunity reviews",
    "date": "2026-12-16",
@@ -14584,51 +14765,6 @@
    "date": "2026-11-05",
    "meta": [
     "Müller YM, Pavicic E, Schürch E et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-42982336",
-   "type": "paper",
-   "topics": [
-    "reprogramming"
-   ],
-   "title": "Metabolic checkpoints as signaling hubs: How metabolite signals rewire antitumor immunity and immunotherapy response.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42982336/",
-   "source": "The international journal of biochemistry & cell biology",
-   "date": "2026-11-04",
-   "meta": [
-    "Zhong Y, Wang Y, Wang L et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-42982408",
-   "type": "paper",
-   "topics": [
-    "oncology"
-   ],
-   "title": "Event-free survival in patients with early triple-negative breast cancer receiving platinum-free, de-escalated anti-PD-1 neoadjuvant therapy: an updated analysis of the NeoTENNIS trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42982408/",
-   "source": "Cancer letters",
-   "date": "2026-11-04",
-   "meta": [
-    "Hao S, Wang X, Ma LX et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-42978995",
-   "type": "paper",
-   "topics": [
-    "mrna"
-   ],
-   "title": "The evolution of antigen specific cancer immunotherapy from adoptive cell therapy to personalized cancer vaccines.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42978995/",
-   "source": "Discover oncology",
-   "date": "2026-11-04",
-   "meta": [
-    "Chen Q, Yang S, Yu H et al."
    ],
    "firstSeen": "2026-11-30"
   }
