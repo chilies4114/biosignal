@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:56:59.493Z",
+ "updated": "2026-12-23T19:37:52.970Z",
  "topics": [
   {
    "id": "glp1",
@@ -54,13 +54,13 @@
   "BioPharma Dive": {
    "ok": 1,
    "failed": 0,
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "STAT": {
    "ok": 1,
    "failed": 0,
-   "items": 6,
+   "items": 4,
    "errors": []
   },
   "Fierce Biotech": {
@@ -73,6 +73,63 @@
   }
  },
  "items": [
+  {
+   "id": "pm-43229992",
+   "type": "paper",
+   "topics": [
+    "biologics"
+   ],
+   "title": "When cells change the course from HER2-negative to actionable HER2-low with response to trastuzumab deruxtecan in leptomeningeal metastasis: A case report.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43229992/",
+   "source": "Oncology letters",
+   "date": "2026-12-23",
+   "meta": [
+    "Çelebi A, Güren AK, Kocaaslan E et al."
+   ],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "nw-https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+   "type": "news",
+   "topics": [
+    "pharma"
+   ],
+   "title": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+   "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-23",
+   "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/0Ji_8vuSFNkANC4aPmbqLev61iJBHf6Kl3sGJt3LgMY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjI3NzEwNDk4X3pJUnRuUlcuanBn.webp\"/></div></figure><p>A verdict for &ldquo;COMP360,&rdquo; a synthetic form of psilocybin tested against&nbsp;hard-to-treat depression, should arrive by July 4 at the latest.</p>",
+   "meta": [],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "nw-https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+   "type": "news",
+   "topics": [
+    "pharma"
+   ],
+   "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+   "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-23",
+   "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/idsdMAHsPbXObDUtQW2qRG7uveBUVv6HCTn9NTtlDOI/g:nowe:0:0/c:1207:682/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDgzOTIxNzkzLmpwZw==.webp\"/></div></figure><p>The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte",
+   "meta": [],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "nw-https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/",
+   "type": "news",
+   "topics": [
+    "oncology"
+   ],
+   "title": "New vaccine tested in mice may prevent stomach cancer",
+   "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/",
+   "source": "STAT",
+   "date": "2026-12-23",
+   "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
+   "meta": [],
+   "firstSeen": "2026-12-23"
+  },
   {
    "id": "ct-NCT07724457",
    "type": "trial",
@@ -938,6 +995,186 @@
    "summary": "Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes.",
    "meta": [],
    "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "pm-43228291",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Chondrocyte senescence in facet joint cartilage of adolescent idiopathic scoliosis and the therapeutic potential of senolytic drugs.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228291/",
+   "source": "Osteoarthritis and cartilage",
+   "date": "2026-12-22",
+   "meta": [
+    "Sheng K, Cherif H, Brigato P et al."
+   ],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "pm-43228094",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "Metabolic plasticity as a driver of tumour heterogeneity: Molecular adaptation, spatial metabolic microenvironment, biomarkers and therapeutic vulnerabilities.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228094/",
+   "source": "Metabolism: clinical and experimental",
+   "date": "2026-12-22",
+   "meta": [
+    "Mewati PK, Sundram S, Balaraman AK et al."
+   ],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "pm-43228033",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Targeting CLDN18.2 in Gastrointestinal Malignancies: Clinical Evidence, Therapeutic Modalities, and Future Directions.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228033/",
+   "source": "Cancer letters",
+   "date": "2026-12-22",
+   "meta": [
+    "Laliotis G, Pourbahrighesmat S, Tojjari A et al."
+   ],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "pm-43228451",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Phase-I trial of neoadjuvant DURValumab ImmunoTherapy (DURVIT) delivered peritumorally in early-stage cervical cancer: safety and immune efficacy data.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228451/",
+   "source": "Journal for immunotherapy of cancer",
+   "date": "2026-12-22",
+   "meta": [
+    "Strikwerda MA, Rotman J, Jordanova ES et al."
+   ],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "pm-43228505",
+   "type": "paper",
+   "topics": [
+    "crispr"
+   ],
+   "title": "CRISPR-Cas diagnostics and nanostructured lipid carriers: A dual approach to overcome tuberculosis treatment non-adherence in India.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228505/",
+   "source": "The Indian journal of tuberculosis",
+   "date": "2026-12-22",
+   "meta": [
+    "Singh H, Goel B, Singh R"
+   ],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "pm-43228705",
+   "type": "paper",
+   "topics": [
+    "mrna"
+   ],
+   "title": "The Immunotherapy Triad in Acute Leukemia: Closing the Gaps Between CAR-T Cells, Antibodies, and Vaccines for a Synergistic Ecosystem.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228705/",
+   "source": "Clinical and translational science",
+   "date": "2026-12-22",
+   "meta": [
+    "Babashahi M, Abdolhosseini B, Mortazavi SMA et al."
+   ],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "pm-43228298",
+   "type": "paper",
+   "topics": [
+    "mrna"
+   ],
+   "title": "Multistep machine learning-engineered exosomes break through pulmonary barriers for mRNA therapeutics.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228298/",
+   "source": "Journal of controlled release : official journal of the Controlled Release Society",
+   "date": "2026-12-22",
+   "meta": [
+    "Luo M, Liu Y, Tian T et al."
+   ],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "pm-43227935",
+   "type": "paper",
+   "topics": [
+    "mrna"
+   ],
+   "title": "Nidogen 1 mRNA vaccine facilitates T cell homing and induces anti-tumor immunity against hepatocellular carcinoma.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43227935/",
+   "source": "Cell reports. Medicine",
+   "date": "2026-12-22",
+   "meta": [
+    "Xia L, Liu J, Xia H et al."
+   ],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "pm-43228947",
+   "type": "paper",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Temporal dynamics of 24-hr heart rate variability in patients with critical illness who have sepsis: methodologic insights and clinical implications.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228947/",
+   "source": "Canadian journal of anaesthesia = Journal canadien d'anesthesie",
+   "date": "2026-12-22",
+   "meta": [
+    "Coldewey SM, Ossa VM, Standke A et al."
+   ],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "pm-43228754",
+   "type": "paper",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Altered glymphatic‑related diffusion in acute anorexia nervosa: an exploratory DTI‑ALPS study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228754/",
+   "source": "Translational psychiatry",
+   "date": "2026-12-22",
+   "meta": [
+    "de la Cruz F, Schumann A, Rieger K et al."
+   ],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "pm-43227866",
+   "type": "paper",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Heart rate variability during learning and subsequent semantic and procedural memory performance in people with epilepsy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43227866/",
+   "source": "Epilepsy research",
+   "date": "2026-12-22",
+   "meta": [
+    "Kristófersson P, Thomschewski A, van Schalkwijk FJ et al."
+   ],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "nw-https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+   "type": "news",
+   "topics": [
+    "oncology",
+    "biologics"
+   ],
+   "title": "AstraZeneca axes bispecific cancer drug in research setback",
+   "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+   "source": "BioPharma Dive",
+   "date": "2026-12-22",
+   "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/Fjzr5kjcLeZ_A2pzstCyxTNQnZ-ZrmOt89UiifKXUfo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yREI1VzA4LmpwZw==.webp\"/></div></figure><p>The British drugmaker&rsquo;s decision to shelve volrustomig &mdash; once projected as a future blockbuster &mdash; amplifies pressure on the company&rsquo;s other investments in next-generation",
+   "meta": [],
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "ct-NCT07887347",
@@ -4695,6 +4932,21 @@
     "Wang S, Yang X, Wang Z et al."
    ],
    "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "pm-43198650",
+   "type": "paper",
+   "topics": [
+    "glp1"
+   ],
+   "title": "A rationally designed GLP-1/glucagon/GIP receptor tri-agonist with reduced glucagon receptor potency improves metabolic outcomes in obese and diabetic mice.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198650/",
+   "source": "European journal of pharmacology",
+   "date": "2026-12-16",
+   "meta": [
+    "Wu L, Yi T, Qin F et al."
+   ],
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "ct-NCT07067151",
@@ -16279,66 +16531,6 @@
     "Moreno V, Dorta M, Rueda A et al."
    ],
    "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-42998621",
-   "type": "paper",
-   "topics": [
-    "biologics"
-   ],
-   "title": "Use of a c-Met-targeting aptamer-drug conjugate for efficient therapy in both primary and metastatic uveal melanoma.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42998621/",
-   "source": "Biomaterials",
-   "date": "2026-11-07",
-   "meta": [
-    "Pan Z, He J, Dong S et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-42998129",
-   "type": "paper",
-   "topics": [
-    "reprogramming"
-   ],
-   "title": "Epigenetic reprogramming in Urothelial bladder cancer: mechanisms, biomarkers, and therapeutic opportunities.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42998129/",
-   "source": "Epigenetics",
-   "date": "2026-11-07",
-   "meta": [
-    "Yuanjiang Q, Liming Y"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-42998303",
-   "type": "paper",
-   "topics": [
-    "biohacking"
-   ],
-   "title": "Wearable Technologies to Improve Physical Activity, Sedentary Breaks, Training, Sleep, and Safety: The ECSS-Wearable Technologies Special Interest Group Calls for Interdisciplinary Collaboration.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42998303/",
-   "source": "European journal of sport science",
-   "date": "2026-11-07",
-   "meta": [
-    "Düking P, Giurgiu M, Halson S et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-42998362",
-   "type": "paper",
-   "topics": [
-    "reprogramming"
-   ],
-   "title": "DNA methylation of nuclear donor cells and cloning efficiency in cattle.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42998362/",
-   "source": "Theriogenology",
-   "date": "2026-11-07",
-   "meta": [
-    "Moura AO, Caetano AR, Pimenta LKL et al."
-   ],
-   "firstSeen": "2026-12-05"
   }
  ]
 }
