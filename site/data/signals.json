@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:37:52.970Z",
+ "updated": "2026-12-24T19:34:09.676Z",
  "topics": [
   {
    "id": "glp1",
@@ -60,7 +60,7 @@
   "STAT": {
    "ok": 1,
    "failed": 0,
-   "items": 4,
+   "items": 2,
    "errors": []
   },
   "Fierce Biotech": {
@@ -73,6 +73,51 @@
   }
  },
  "items": [
+  {
+   "id": "pm-43235988",
+   "type": "paper",
+   "topics": [
+    "glp1"
+   ],
+   "title": "Preoperative GLP-1 Receptor Agonist Exposure and Two-Year Outcomes After Sleeve Gastrectomy or Roux-en-Y Gastric Bypass in Patients With Type 2 Diabetes.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235988/",
+   "source": "Clinical obesity",
+   "date": "2026-12-24",
+   "meta": [
+    "Axer S, Olbers T, Miras AD"
+   ],
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "pm-43238218",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "p16- and p21-Defined Cell States in Tissue Repair: Functional Heterogeneity and Implications for Targeting Cellular Senescence.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238218/",
+   "source": "Cells",
+   "date": "2026-12-24",
+   "meta": [
+    "Liu D, Zhou Q, Zhang X et al."
+   ],
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "pm-43235863",
+   "type": "paper",
+   "topics": [
+    "pharma"
+   ],
+   "title": "Design Considerations for Bridging Accelerated and Regular Approval Pathways Through Success and Futility Criteria in a One-Trial Approach.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235863/",
+   "source": "Statistics in medicine",
+   "date": "2026-12-24",
+   "meta": [
+    "Zhang F, Gou J"
+   ],
+   "firstSeen": "2026-12-24"
+  },
   {
    "id": "pm-43229992",
    "type": "paper",
@@ -129,6 +174,51 @@
    "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
    "meta": [],
    "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "pm-43234076",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "The aging gut-epigenome axis: uncovering the roles of probiotics, prebiotics, and other bioactive compounds.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234076/",
+   "source": "Gene",
+   "date": "2026-12-23",
+   "meta": [
+    "Shi F, Li Z, Qiu Y"
+   ],
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "pm-43233967",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Phase 1/2a trial of IMC002, VHH-based anti-CLDN18.2 CAR-T in advanced gastric/gastroesophageal junction adenocarcinoma and pancreatic cancers.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43233967/",
+   "source": "Med (New York, N.Y.)",
+   "date": "2026-12-23",
+   "meta": [
+    "Li C, Gou H, Fang W et al."
+   ],
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "pm-43233275",
+   "type": "paper",
+   "topics": [
+    "mrna"
+   ],
+   "title": "Coupling Chemical Capping to Purification Enables Rapid, Fully Chemical Synthesis of Site-Specifically Modified Messenger RNA Cancer Vaccines.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43233275/",
+   "source": "Journal of the American Chemical Society",
+   "date": "2026-12-23",
+   "meta": [
+    "Inagaki M, Kimura Y, Liu Y et al."
+   ],
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "ct-NCT07724457",
@@ -1032,7 +1122,7 @@
    "topics": [
     "oncology"
    ],
-   "title": "Targeting CLDN18.2 in Gastrointestinal Malignancies: Clinical Evidence, Therapeutic Modalities, and Future Directions.",
+   "title": "Targeting CLDN18.2 in gastrointestinal malignancies: Clinical evidence, therapeutic modalities, and future directions.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43228033/",
    "source": "Cancer letters",
    "date": "2026-12-22",
@@ -16486,51 +16576,6 @@
     "Almohtasib J, Kaul S, Perez-Londono A et al."
    ],
    "firstSeen": "2026-12-03"
-  },
-  {
-   "id": "pm-43000069",
-   "type": "paper",
-   "topics": [
-    "glp1"
-   ],
-   "title": "Disentangling semaglutide's effects on motivation in major depressive disorder: A mediation analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43000069/",
-   "source": "Journal of affective disorders",
-   "date": "2026-11-08",
-   "meta": [
-    "Gill H, Badulescu S, Shah H et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43000203",
-   "type": "paper",
-   "topics": [
-    "oncology"
-   ],
-   "title": "Individualizing Apheresis Processing Volumes Using a Predictive Algorithm: Analysis of the CAR T-Cell Collection Protocol Utilized in ACIT001/EXC002, a Phase Ib/II Trial of Decentralized Production of CAR T Cells for Treatment of Relapsed/Refractory Aggressive NHL and ALL.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43000203/",
-   "source": "Journal of clinical apheresis",
-   "date": "2026-11-08",
-   "meta": [
-    "Croden J, Breckenridge Z, Yin C et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-42999628",
-   "type": "paper",
-   "topics": [
-    "oncology"
-   ],
-   "title": "Normalized administered atezolizumab dose and clinical outcomes in advanced solid tumors: an exploratory analysis of the phase I PCD4989g study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42999628/",
-   "source": "Immuno-oncology technology",
-   "date": "2026-11-08",
-   "meta": [
-    "Moreno V, Dorta M, Rueda A et al."
-   ],
-   "firstSeen": "2026-11-30"
   }
  ]
 }
