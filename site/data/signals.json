@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:34:09.676Z",
+ "updated": "2026-12-25T19:21:50.842Z",
  "topics": [
   {
    "id": "glp1",
@@ -117,6 +117,36 @@
     "Zhang F, Gou J"
    ],
    "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "pm-43240518",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "Pollutant-induced airway epithelial injury in asthma: A narrative review of convergent innate immune, neuroimmune and epigenetic pathways and the strength of the evidence.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43240518/",
+   "source": "Ecotoxicology and environmental safety",
+   "date": "2026-12-24",
+   "meta": [
+    "Liang S, Yang H, Wang S et al."
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "pm-43241116",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Allogeneic chimeric antigen receptor (CAR) T cell therapy targeting B7-H3 or IL-13Rα2 in recurrent high-grade glioma: a preclinical and phase I clinical study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43241116/",
+   "source": "Journal for immunotherapy of cancer",
+   "date": "2026-12-24",
+   "meta": [
+    "Chen Y, Zhang H, Shang X et al."
+   ],
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "pm-43229992",
