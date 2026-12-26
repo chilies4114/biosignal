@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:21:50.842Z",
+ "updated": "2026-12-26T18:10:31.722Z",
  "topics": [
   {
    "id": "glp1",
@@ -73,6 +73,66 @@
   }
  },
  "items": [
+  {
+   "id": "pm-43242373",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Senolytic Therapies for Osteoarthritis and Articular Cartilage Repair: A Systematic Review of Preclinical and Clinical Evidence.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242373/",
+   "source": "Cartilage",
+   "date": "2026-12-26",
+   "meta": [
+    "Anzillotti G, Ferrero A, Conte P et al."
+   ],
+   "firstSeen": "2026-12-26"
+  },
+  {
+   "id": "pm-43242538",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "Rhizosphere Microbiome-Mediated Plant Abiotic Stress Tolerance: From Chemical Communication to Transgenerational Stress Memory.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242538/",
+   "source": "FEMS microbiology reviews",
+   "date": "2026-12-26",
+   "meta": [
+    "Chen L, Ma Q, Li J et al."
+   ],
+   "firstSeen": "2026-12-26"
+  },
+  {
+   "id": "pm-43242006",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "Endothelial CRBN Deficiency Aggravates Cerebral Edema after Traumatic Brain Injury through PDK1-Driven Epigenetic Reprogramming.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242006/",
+   "source": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "date": "2026-12-25",
+   "meta": [
+    "Wang L, Li W, Chang J et al."
+   ],
+   "firstSeen": "2026-12-26"
+  },
+  {
+   "id": "pm-43241773",
+   "type": "paper",
+   "topics": [
+    "crispr"
+   ],
+   "title": "Trisomy 21 Dosage Correction.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43241773/",
+   "source": "Molecular genetics & genomic medicine",
+   "date": "2026-12-25",
+   "meta": [
+    "Ibrahim HY, Imran W, Sajid H et al."
+   ],
+   "firstSeen": "2026-12-26"
+  },
   {
    "id": "pm-43235988",
    "type": "paper",
@@ -16559,53 +16619,6 @@
    "summary": "In this episode of The Top Line, Dr Roxanne Ferdinand, Head of Global Medical Affairs, Oncology at Ipsen, explores how researchers turn a deeper understanding of biology into sharper scientific questions.",
    "meta": [],
    "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "ct-NCT07665515",
-   "type": "trial",
-   "topics": [
-    "mrna"
-   ],
-   "title": "Study of CryptiVax-1001 in Maintenance Setting for Advanced Serous Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
-   "url": "https://clinicaltrials.gov/study/NCT07665515",
-   "source": "Epitopea Ltd",
-   "date": "2026-11-10",
-   "meta": [
-    "NCT07665515",
-    "Phase 1",
-    "Recruiting"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43008461",
-   "type": "paper",
-   "topics": [
-    "glp1"
-   ],
-   "title": "Alcohol consumption, lifestyle behaviors, and emotional well-being during GLP-1 receptor agonist therapy: a post hoc analysis of the several study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43008461/",
-   "source": "Addictive behaviors",
-   "date": "2026-11-10",
-   "meta": [
-    "Seijas-Amigo J, Salgado-Barreira Á, Castelo-Dominguez R et al."
-   ],
-   "firstSeen": "2026-12-03"
-  },
-  {
-   "id": "pm-43009427",
-   "type": "paper",
-   "topics": [
-    "pharma"
-   ],
-   "title": "Comparison of novel salvage therapies for BCG-unresponsive NMIBC against gemcitabine/docetaxel: A reconstructed individual patient data analysis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43009427/",
-   "source": "Urologic oncology",
-   "date": "2026-11-10",
-   "meta": [
-    "Almohtasib J, Kaul S, Perez-Londono A et al."
-   ],
-   "firstSeen": "2026-12-03"
   }
  ]
 }
