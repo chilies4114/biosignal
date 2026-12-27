@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:10:31.722Z",
+ "updated": "2026-12-27T18:30:03.918Z",
  "topics": [
   {
    "id": "glp1",
@@ -102,6 +102,51 @@
     "Chen L, Ma Q, Li J et al."
    ],
    "firstSeen": "2026-12-26"
+  },
+  {
+   "id": "pm-43243382",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "A novel galactoarabinoglucan from Astragalus membranaceus inhibits pancreatic cancer cell growth as a potential senolytic by targeting G3BP1 and suppressing mTOR/4EBP1 signaling.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43243382/",
+   "source": "Carbohydrate polymers",
+   "date": "2026-12-26",
+   "meta": [
+    "Zhang Y, Mao M, Cao Y et al."
+   ],
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "pm-43242883",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "Endothelial immunosuppressive remodeling in infectious diseases and sepsis: features, mechanisms, and therapeutic opportunities.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242883/",
+   "source": "International immunopharmacology",
+   "date": "2026-12-26",
+   "meta": [
+    "Wang H, Li H, Yang S et al."
+   ],
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "pm-43242860",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "Interpret the multimodal architecture of leukemia development: From genetic driving factors to clinical precision.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242860/",
+   "source": "Translational oncology",
+   "date": "2026-12-26",
+   "meta": [
+    "Obeagu EI"
+   ],
+   "firstSeen": "2026-12-27"
   },
   {
    "id": "pm-43242006",
@@ -5129,6 +5174,21 @@
    "firstSeen": "2026-12-23"
   },
   {
+   "id": "pm-43198885",
+   "type": "paper",
+   "topics": [
+    "glp1"
+   ],
+   "title": "Clinical outcomes associated with glucagon-like peptide-1-based therapies following hospitalization for heart failure with preserved ejection fraction.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198885/",
+   "source": "International journal of cardiology",
+   "date": "2026-12-16",
+   "meta": [
+    "O'Leary C, Alabdallah K, Shahab S et al."
+   ],
+   "firstSeen": "2026-12-27"
+  },
+  {
    "id": "ct-NCT07067151",
    "type": "trial",
    "topics": [
@@ -6109,6 +6169,21 @@
     "Wieczorek M, Ryan J, Orav EJ et al."
    ],
    "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "pm-43192451",
+   "type": "paper",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "The psychophysiology of comorbidity: Reduced heart rate variability in children and adolescents with comorbid fear-based and depressive disorders.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192451/",
+   "source": "Journal of psychiatric research",
+   "date": "2026-12-15",
+   "meta": [
+    "Sain KS, Stubbing J, Tolin DF"
+   ],
+   "firstSeen": "2026-12-27"
   },
   {
    "id": "ct-NCT07902921",
@@ -10809,6 +10884,21 @@
    "firstSeen": "2026-12-17"
   },
   {
+   "id": "pm-43148317",
+   "type": "paper",
+   "topics": [
+    "biologics"
+   ],
+   "title": "Design and evolution of the next generation of HER2 inhibitors: From novel heterocyclic scaffolds to PROTACs and ADCs in breast cancer therapy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148317/",
+   "source": "European journal of medicinal chemistry",
+   "date": "2026-12-07",
+   "meta": [
+    "Teli G, Kataria U, Pal R et al."
+   ],
+   "firstSeen": "2026-12-27"
+  },
+  {
    "id": "pm-43144362",
    "type": "paper",
    "topics": [
@@ -12567,6 +12657,21 @@
    "summary": "A recent Nature Cancer study from the University of Southern Denmark challenged a longstanding theory of cancer growth, showing that cancer cells unable to produce dTMP tap surrounding cells to fuel their own proliferation.",
    "meta": [],
    "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "pm-43131632",
+   "type": "paper",
+   "topics": [
+    "biologics"
+   ],
+   "title": "Quantitative distribution analysis of an antibody-drug conjugate payload in tumor tissues and pseudo-biopsy specimens by MALDI imaging mass spectrometry and LC-MS/MS coupled with laser microdissection.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43131632/",
+   "source": "Journal of chromatography. B, Analytical technologies in the biomedical and life sciences",
+   "date": "2026-12-03",
+   "meta": [
+    "Urasaki Y, Sakai N, Nitta SI et al."
+   ],
+   "firstSeen": "2026-12-27"
   },
   {
    "id": "pm-43121089",
@@ -16560,65 +16665,6 @@
     "Lee Y, Lee J, Oh EY et al."
    ],
    "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43014460",
-   "type": "paper",
-   "topics": [
-    "crispr"
-   ],
-   "title": "Functional characterization of os9 reveals its role in zebrafish developmental regulation.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43014460/",
-   "source": "Gene",
-   "date": "2026-11-11",
-   "meta": [
-    "Xie Q, Wu L, Wu J et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43014500",
-   "type": "paper",
-   "topics": [
-    "biologics"
-   ],
-   "title": "Design of a Kv1.3×CD25 bispecific antibody to preferentially inhibit activated T cells and ameliorate T-cell-driven colitis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43014500/",
-   "source": "European journal of pharmacology",
-   "date": "2026-11-11",
-   "meta": [
-    "Deng J, Liu Y, Chen N et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43011228",
-   "type": "paper",
-   "topics": [
-    "glp1"
-   ],
-   "title": "GLP-1 based therapy of obesity and type 2 diabetes.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43011228/",
-   "source": "Diabetology international",
-   "date": "2026-11-11",
-   "meta": [
-    "Holst JJ"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "nw-https://www.fiercebiotech.com/sponsored/more-one-answer-look-future-blood-cancer-innovation",
-   "type": "news",
-   "topics": [
-    "oncology"
-   ],
-   "title": "More than one answer: a look at the future of blood cancer innovation",
-   "url": "https://www.fiercebiotech.com/sponsored/more-one-answer-look-future-blood-cancer-innovation",
-   "source": "Fierce Biotech",
-   "date": "2026-11-11",
-   "summary": "In this episode of The Top Line, Dr Roxanne Ferdinand, Head of Global Medical Affairs, Oncology at Ipsen, explores how researchers turn a deeper understanding of biology into sharper scientific questions.",
-   "meta": [],
-   "firstSeen": "2026-12-08"
   }
  ]
 }
