@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:25:09.008Z",
+ "updated": "2026-12-29T20:49:44.620Z",
  "topics": [
   {
    "id": "glp1",
@@ -74,6 +74,624 @@
  },
  "items": [
   {
+   "id": "ct-NCT05642195",
+   "type": "trial",
+   "topics": [
+    "pharma",
+    "reprogramming"
+   ],
+   "title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
+   "url": "https://clinicaltrials.gov/study/NCT05642195",
+   "source": "National Cancer Institute (NCI)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT05642195",
+    "Phase 1/Phase 2",
+    "Suspended"
+   ],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "ct-NCT07067151",
+   "type": "trial",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Using Smartwatches to Monitor Smoking in Real-life Situations",
+   "url": "https://clinicaltrials.gov/study/NCT07067151",
+   "source": "National Institute on Minority Health and Health Disparities (NIMHD)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07067151",
+    "Enrolling by invitation"
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "ct-NCT07930585",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "Transmission-Blocking Vaccine Pvs230D1-EPA/Matrix-M in Healthy Malaria-Naive Adults Using a Plasmodium Vivax Controlled Human Malaria Infection and Transmission Model",
+   "url": "https://clinicaltrials.gov/study/NCT07930585",
+   "source": "National Institute of Allergy and Infectious Diseases (NIAID)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07930585",
+    "Phase 1/Phase 2",
+    "Not yet recruiting"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "id": "ct-NCT05564390",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "MYELOMATCH: A Screening Study to Assign People With Myeloid Cancer to a Treatment Study or Standard of Care Treatment Within myeloMATCH (MyeloMATCH Screening Trial)",
+   "url": "https://clinicaltrials.gov/study/NCT05564390",
+   "source": "National Cancer Institute (NCI)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT05564390",
+    "Phase 2",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "ct-NCT06991738",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "177Lu-DOTA-EB-TATE in Adult Patients With Metastatic, Radioactive Iodine Non-Responsive Oncocytic (Hurthle-Cell) Thyroid Cancer",
+   "url": "https://clinicaltrials.gov/study/NCT06991738",
+   "source": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT06991738",
+    "Phase 1/Phase 2",
+    "Not yet recruiting"
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "ct-NCT07215858",
+   "type": "trial",
+   "topics": [
+    "pharma"
+   ],
+   "title": "BPL-1357 Against H1N1 Influenza Virus Challenge",
+   "url": "https://clinicaltrials.gov/study/NCT07215858",
+   "source": "National Institute of Allergy and Infectious Diseases (NIAID)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07215858",
+    "Phase 2",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "ct-NCT06694454",
+   "type": "trial",
+   "topics": [
+    "oncology",
+    "pharma"
+   ],
+   "title": "Neoadjuvant Inhaled Azacytidine With Platinum-Based Chemotherapy and Durvalumab (MEDI4736) - a Combined Epigenetic-Immunotherapy (AZA-AEGEAN) Regimen for Operable Early-Stage Non-Small Cell Lung Cancer (NSCLC)",
+   "url": "https://clinicaltrials.gov/study/NCT06694454",
+   "source": "National Cancer Institute (NCI)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT06694454",
+    "Phase 1/Phase 2",
+    "Suspended"
+   ],
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "ct-NCT07845500",
+   "type": "trial",
+   "topics": [
+    "glp1"
+   ],
+   "title": "A Study to Learn About Switching to a Monthly Study Medicine Called Berobenatide (PF-08653944) to Help Keep Weight Off in People With Overweight or Obesity",
+   "url": "https://clinicaltrials.gov/study/NCT07845500",
+   "source": "Pfizer",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07845500",
+    "Phase 3",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "ct-NCT07667400",
+   "type": "trial",
+   "topics": [
+    "pharma"
+   ],
+   "title": "Docetaxel and SX-682 in Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma, Salivary Gland Carcinoma, and Advanced Prostate Cancer",
+   "url": "https://clinicaltrials.gov/study/NCT07667400",
+   "source": "National Cancer Institute (NCI)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07667400",
+    "Phase 1/Phase 2",
+    "Suspended"
+   ],
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "ct-NCT07466017",
+   "type": "trial",
+   "topics": [
+    "glp1"
+   ],
+   "title": "A Study of CS060380 Tablets in Patients With MASH and Obesity",
+   "url": "https://clinicaltrials.gov/study/NCT07466017",
+   "source": "Cascade Pharmaceuticals, Inc",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07466017",
+    "Phase 2",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "ct-NCT04579224",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "Comparing the New Anti-cancer Drug Eribulin With Chemotherapy Against the Usual Chemotherapy Alone in Metastatic Urothelial Cancer",
+   "url": "https://clinicaltrials.gov/study/NCT04579224",
+   "source": "National Cancer Institute (NCI)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT04579224",
+    "Phase 3",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "ct-NCT06868914",
+   "type": "trial",
+   "topics": [
+    "pharma"
+   ],
+   "title": "Phase I Trial of High-Density Theta Burst Stimulation (hdTBS)",
+   "url": "https://clinicaltrials.gov/study/NCT06868914",
+   "source": "National Institute on Drug Abuse (NIDA)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT06868914",
+    "Phase 1",
+    "Not yet recruiting"
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "id": "ct-NCT07893457",
+   "type": "trial",
+   "topics": [
+    "glp1"
+   ],
+   "title": "Effects of Tirzepatide on Esophagogastric Junction Mechanics, Reflux Burden, and Gastric Physiology in Adults With Obesity",
+   "url": "https://clinicaltrials.gov/study/NCT07893457",
+   "source": "Mayo Clinic",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07893457",
+    "Phase 4",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT08017919",
+   "type": "trial",
+   "topics": [
+    "glp1"
+   ],
+   "title": "Longitudinal Outcomes of Tirzepatide Over 12 Months",
+   "url": "https://clinicaltrials.gov/study/NCT08017919",
+   "source": "Radboud University Medical Center",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT08017919",
+    "Completed"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT08018244",
+   "type": "trial",
+   "topics": [
+    "glp1"
+   ],
+   "title": "A Study Of CookUnity Diet Line In GLP-1 Weight Loss Treatments",
+   "url": "https://clinicaltrials.gov/study/NCT08018244",
+   "source": "Mayo Clinic",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT08018244",
+    "Not yet recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "pm-43251635",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Periodontitis and immunosenescence: Mechanisms, systemic consequences, and emerging therapeutic targets.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43251635/",
+   "source": "Periodontology 2000",
+   "date": "2026-12-29",
+   "meta": [
+    "Bonilla M, Galindo-Fernández A, Sainz J et al."
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT07270120",
+   "type": "trial",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Senolytics for Secondary Progressive MS",
+   "url": "https://clinicaltrials.gov/study/NCT07270120",
+   "source": "Ohio State University",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07270120",
+    "Phase 1",
+    "Not yet recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT07173166",
+   "type": "trial",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Non-Pharmacological Interventions for Neurotoxicity in Hematologic Patients Receiving CAR-T Therapy",
+   "url": "https://clinicaltrials.gov/study/NCT07173166",
+   "source": "Instituto de Investigacion Sanitaria INCLIVA",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07173166",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT06581081",
+   "type": "trial",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Bridging Allogeneic Hematopoietic Stem Cell Transplantation or Not After CD19 CAR - T (S1904) Cell Therapy for r/r B-cell Acute Lymphoblastic Leukemia",
+   "url": "https://clinicaltrials.gov/study/NCT06581081",
+   "source": "Peking University People's Hospital",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT06581081",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT07333573",
+   "type": "trial",
+   "topics": [
+    "oncology"
+   ],
+   "title": "A Hypoxia-Inducible CAR-T Cell Targeting AXL and CD73 for Advanced Gastric Cancer",
+   "url": "https://clinicaltrials.gov/study/NCT07333573",
+   "source": "Shanghai Zhongshan Hospital",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07333573",
+    "Phase 1/Phase 2",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT08017165",
+   "type": "trial",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Efficacy and Safety of Hepatic Artery Infusion Chemotherapy With the RALOX Regimen (Raltitrexed and Oxaliplatin) Combined With Sintilimab and Bevacizumab in Patients With Unresectable Hepatocellular Carcinoma",
+   "url": "https://clinicaltrials.gov/study/NCT08017165",
+   "source": "Cheng Qi",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT08017165",
+    "Phase 4",
+    "Not yet recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT06439836",
+   "type": "trial",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Pembrolizumab Plus CA-4948 for the Treatment of Patients With Progressive Metastatic Urothelial Cancer Despite Prior Immunotherapy",
+   "url": "https://clinicaltrials.gov/study/NCT06439836",
+   "source": "National Cancer Institute (NCI)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT06439836",
+    "Phase 1",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT06897930",
+   "type": "trial",
+   "topics": [
+    "oncology"
+   ],
+   "title": "A Study to Investigate the Safety, Tolerability, and Efficacy of AZD0120 in Adults With Refractory SLE",
+   "url": "https://clinicaltrials.gov/study/NCT06897930",
+   "source": "AstraZeneca",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT06897930",
+    "Phase 1/Phase 2",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT07381634",
+   "type": "trial",
+   "topics": [
+    "oncology"
+   ],
+   "title": "The Safety and Efficacy of Ondansetron in Reducing Immune Checkpoint Inhibitor-Related Toxicities",
+   "url": "https://clinicaltrials.gov/study/NCT07381634",
+   "source": "First Affiliated Hospital of Wenzhou Medical University",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07381634",
+    "Phase 2",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT05294588",
+   "type": "trial",
+   "topics": [
+    "pharma"
+   ],
+   "title": "Efficacy of Immunization With 4C-MenB in Preventing Experimental Urethral Infection With Neisseria Gonorrhoeae",
+   "url": "https://clinicaltrials.gov/study/NCT05294588",
+   "source": "University of North Carolina, Chapel Hill",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT05294588",
+    "Phase 2",
+    "Terminated"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT08013408",
+   "type": "trial",
+   "topics": [
+    "pharma"
+   ],
+   "title": "A Phase 3 Trial of Fixed-duration (12 Cycles) Ve-netoclax/ Obinutuzumab vs. Fixed-duration (15 Cycles) Venetoclax/ Pirtobrutinib vs. MRD-guided Venetoclax/ Pirtobrutinib in Patients With Previously Untreated Chronic Lymphocytic Leukaemia (CLL)/ Small Lymphocytic Lymphoma (SLL)",
+   "url": "https://clinicaltrials.gov/study/NCT08013408",
+   "source": "German CLL Study Group",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT08013408",
+    "Phase 3",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT07531251",
+   "type": "trial",
+   "topics": [
+    "pharma"
+   ],
+   "title": "Clinical Trial in Patients With Barth Syndrome- 4TAZPower",
+   "url": "https://clinicaltrials.gov/study/NCT07531251",
+   "source": "Stealth BioTherapeutics Inc.",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07531251",
+    "Phase 4",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT01272037",
+   "type": "trial",
+   "topics": [
+    "pharma"
+   ],
+   "title": "Tamoxifen Citrate, Letrozole, Anastrozole, or Exemestane With or Without Chemotherapy in Treating Patients With Invasive RxPONDER Breast Cancer",
+   "url": "https://clinicaltrials.gov/study/NCT01272037",
+   "source": "National Cancer Institute (NCI)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT01272037",
+    "Phase 3",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT03739814",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "Inotuzumab Ozogamicin and Blinatumomab With or Without Ponatinib in Treating Patients With Newly Diagnosed, Recurrent, or Refractory CD22-Positive B-Lineage Acute Lymphoblastic Leukemia",
+   "url": "https://clinicaltrials.gov/study/NCT03739814",
+   "source": "National Cancer Institute (NCI)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT03739814",
+    "Phase 2",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT02465060",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Trial)",
+   "url": "https://clinicaltrials.gov/study/NCT02465060",
+   "source": "National Cancer Institute (NCI)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT02465060",
+    "Phase 2",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT07935369",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "RC118 Combined With RC148 as First-Line Treatment for Claudin 18.2-Positive, HER2-Negative Advanced G/GEJ Adenocarcinoma",
+   "url": "https://clinicaltrials.gov/study/NCT07935369",
+   "source": "RemeGen Co., Ltd.",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07935369",
+    "Phase 2/Phase 3",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT07990840",
+   "type": "trial",
+   "topics": [
+    "biologics"
+   ],
+   "title": "Study of the Safety and Pharmacokinetics of a Human Bispecific Antibody VRC-EBOMAB0120-00-AB (BiSp107LS), Administered Intravenously to Healthy Adults",
+   "url": "https://clinicaltrials.gov/study/NCT07990840",
+   "source": "National Institute of Allergy and Infectious Diseases (NIAID)",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07990840",
+    "Phase 1",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "pm-43252336",
+   "type": "paper",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Multimodal Wearable Physiologic Signals for Identification of Hypoglycemia and Hyperglycemia in Adults With Type 1 Diabetes: A Prospective Multicenter Study.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43252336/",
+   "source": "Journal of diabetes",
+   "date": "2026-12-29",
+   "meta": [
+    "Hu X, Hong S, Tang Y et al."
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT07286019",
+   "type": "trial",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Effects of Long Duration Cycling in People With Type 1 Diabetes",
+   "url": "https://clinicaltrials.gov/study/NCT07286019",
+   "source": "Universitat de Girona",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07286019",
+    "Completed"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT07096102",
+   "type": "trial",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Efficacy of a Health Empowerment Theory Based Health Information Literacy Promotion Intervention in Individuals With Metabolic Syndrome",
+   "url": "https://clinicaltrials.gov/study/NCT07096102",
+   "source": "Meihua Ji",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07096102",
+    "Completed"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT07081191",
+   "type": "trial",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Dose-response Effect of Community Dance Programme",
+   "url": "https://clinicaltrials.gov/study/NCT07081191",
+   "source": "National University of Singapore",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT07081191",
+    "Active not recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "ct-NCT05177965",
+   "type": "trial",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "The Metabolic and Circadian Effects of Shift Work",
+   "url": "https://clinicaltrials.gov/study/NCT05177965",
+   "source": "Tinh-Hai Collet, MD",
+   "date": "2026-12-29",
+   "meta": [
+    "NCT05177965",
+    "Completed"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
    "id": "ct-NCT06903923",
    "type": "trial",
    "topics": [
@@ -106,24 +724,6 @@
     "Recruiting"
    ],
    "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "ct-NCT05642195",
-   "type": "trial",
-   "topics": [
-    "pharma",
-    "reprogramming"
-   ],
-   "title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
-   "url": "https://clinicaltrials.gov/study/NCT05642195",
-   "source": "National Cancer Institute (NCI)",
-   "date": "2026-12-28",
-   "meta": [
-    "NCT05642195",
-    "Phase 1/Phase 2",
-    "Suspended"
-   ],
-   "firstSeen": "2026-12-04"
   },
   {
    "id": "ct-NCT07748403",
@@ -177,22 +777,6 @@
    "firstSeen": "2026-12-09"
   },
   {
-   "id": "ct-NCT07067151",
-   "type": "trial",
-   "topics": [
-    "biohacking"
-   ],
-   "title": "Using Smartwatches to Monitor Smoking in Real-life Situations",
-   "url": "https://clinicaltrials.gov/study/NCT07067151",
-   "source": "National Institute on Minority Health and Health Disparities (NIMHD)",
-   "date": "2026-12-28",
-   "meta": [
-    "NCT07067151",
-    "Enrolling by invitation"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
    "id": "ct-NCT04339764",
    "type": "trial",
    "topics": [
@@ -208,23 +792,6 @@
     "Recruiting"
    ],
    "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "ct-NCT07930585",
-   "type": "trial",
-   "topics": [
-    "biologics"
-   ],
-   "title": "Transmission-Blocking Vaccine Pvs230D1-EPA/Matrix-M in Healthy Malaria-Naive Adults Using a Plasmodium Vivax Controlled Human Malaria Infection and Transmission Model",
-   "url": "https://clinicaltrials.gov/study/NCT07930585",
-   "source": "National Institute of Allergy and Infectious Diseases (NIAID)",
-   "date": "2026-12-28",
-   "meta": [
-    "NCT07930585",
-    "Phase 1/Phase 2",
-    "Not yet recruiting"
-   ],
-   "firstSeen": "2026-12-03"
   },
   {
    "id": "ct-NCT06431594",
@@ -1071,6 +1638,98 @@
    "firstSeen": "2026-12-28"
   },
   {
+   "id": "ct-NCT07796477",
+   "type": "trial",
+   "topics": [
+    "glp1"
+   ],
+   "title": "A Study of SYH2069 Injection in Participants With T2DM Not Controlled With Diet/Exercise Alone or Metformin",
+   "url": "https://clinicaltrials.gov/study/NCT07796477",
+   "source": "CSPC Ouyi Pharmaceutical Co., Ltd.",
+   "date": "2026-12-28",
+   "meta": [
+    "NCT07796477",
+    "Phase 2",
+    "Recruiting"
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "pm-43251279",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Cross-dataset Transcriptomic Analysis of Shared HGPS Features and Exploratory Quantum Network Benchmarking.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43251279/",
+   "source": "In vivo (Athens, Greece)",
+   "date": "2026-12-28",
+   "meta": [
+    "Jeong Y, Byun J, Kim Y et al."
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "pm-43250962",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Decoding cellular senescence in aging and age-related diseases: From multimodal senotype mapping to precision senotherapeutics.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43250962/",
+   "source": "Ageing research reviews",
+   "date": "2026-12-28",
+   "meta": [
+    "An X, Ji Y, Ren X et al."
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "pm-43251430",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "Yamanaka factors, Trop-2, FOLR1, and related biomarkers in penile squamous cell carcinoma.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43251430/",
+   "source": "The journal of pathology. Clinical research",
+   "date": "2026-12-28",
+   "meta": [
+    "Hrudka J, Matěj R, Prouzová Z et al."
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "pm-43251031",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "Epigenetic reprogramming in immunotherapy resistance: mechanisms and therapeutic opportunities.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43251031/",
+   "source": "Pharmacological research",
+   "date": "2026-12-28",
+   "meta": [
+    "Liu Y, Zhou J, Lin A et al."
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "pm-43251372",
+   "type": "paper",
+   "topics": [
+    "mrna"
+   ],
+   "title": "mRNA-LNP-engineered CAR-dendritic cells enhance neoantigen vaccine immunogenicity for potent antitumor immunity.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43251372/",
+   "source": "Trends in biotechnology",
+   "date": "2026-12-28",
+   "meta": [
+    "Luo Z, Han L, Ma Z et al."
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
    "id": "pm-43242373",
    "type": "paper",
    "topics": [
@@ -1369,23 +2028,6 @@
     "Recruiting"
    ],
    "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "ct-NCT05564390",
-   "type": "trial",
-   "topics": [
-    "biologics"
-   ],
-   "title": "MYELOMATCH: A Screening Study to Assign People With Myeloid Cancer to a Treatment Study or Standard of Care Treatment Within myeloMATCH (MyeloMATCH Screening Trial)",
-   "url": "https://clinicaltrials.gov/study/NCT05564390",
-   "source": "National Cancer Institute (NCI)",
-   "date": "2026-12-22",
-   "meta": [
-    "NCT05564390",
-    "Phase 2",
-    "Recruiting"
-   ],
-   "firstSeen": "2026-12-18"
   },
   {
    "id": "ct-NCT08003970",
@@ -3510,6 +4152,21 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "pm-43216649",
+   "type": "paper",
+   "topics": [
+    "crispr"
+   ],
+   "title": "A dual-modal biosensor using CRISPR/Cas12a coupled with HCR for detecting SARS-CoV-2 RNA.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216649/",
+   "source": "Analytical biochemistry",
+   "date": "2026-12-19",
+   "meta": [
+    "Li X, Li Y, Wang Y et al."
+   ],
+   "firstSeen": "2026-12-29"
+  },
+  {
    "id": "ct-NCT07174843",
    "type": "trial",
    "topics": [
@@ -4327,23 +4984,6 @@
     "Maepa MB, Samudh N, Neves K et al."
    ],
    "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "ct-NCT06991738",
-   "type": "trial",
-   "topics": [
-    "biologics"
-   ],
-   "title": "177Lu-DOTA-EB-TATE in Adult Patients With Metastatic, Radioactive Iodine Non-Responsive Oncocytic (Hurthle-Cell) Thyroid Cancer",
-   "url": "https://clinicaltrials.gov/study/NCT06991738",
-   "source": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
-   "date": "2026-12-17",
-   "meta": [
-    "NCT06991738",
-    "Phase 1/Phase 2",
-    "Not yet recruiting"
-   ],
-   "firstSeen": "2026-11-30"
   },
   {
    "id": "ct-NCT07993700",
@@ -7047,41 +7687,6 @@
    "firstSeen": "2026-11-30"
   },
   {
-   "id": "ct-NCT07215858",
-   "type": "trial",
-   "topics": [
-    "pharma"
-   ],
-   "title": "BPL-1357 Against H1N1 Influenza Virus Challenge",
-   "url": "https://clinicaltrials.gov/study/NCT07215858",
-   "source": "National Institute of Allergy and Infectious Diseases (NIAID)",
-   "date": "2026-12-14",
-   "meta": [
-    "NCT07215858",
-    "Phase 2",
-    "Recruiting"
-   ],
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "ct-NCT06694454",
-   "type": "trial",
-   "topics": [
-    "oncology",
-    "pharma"
-   ],
-   "title": "Neoadjuvant Inhaled Azacytidine With Platinum-Based Chemotherapy and Durvalumab (MEDI4736) - a Combined Epigenetic-Immunotherapy (AZA-AEGEAN) Regimen for Operable Early-Stage Non-Small Cell Lung Cancer (NSCLC)",
-   "url": "https://clinicaltrials.gov/study/NCT06694454",
-   "source": "National Cancer Institute (NCI)",
-   "date": "2026-12-14",
-   "meta": [
-    "NCT06694454",
-    "Phase 1/Phase 2",
-    "Suspended"
-   ],
-   "firstSeen": "2026-12-08"
-  },
-  {
    "id": "ct-NCT06917911",
    "type": "trial",
    "topics": [
@@ -8023,23 +8628,6 @@
    "firstSeen": "2026-12-12"
   },
   {
-   "id": "ct-NCT07845500",
-   "type": "trial",
-   "topics": [
-    "glp1"
-   ],
-   "title": "A Study to Learn About Switching to a Monthly Study Medicine Called Berobenatide (PF-08653944) to Help Keep Weight Off in People With Overweight or Obesity",
-   "url": "https://clinicaltrials.gov/study/NCT07845500",
-   "source": "Pfizer",
-   "date": "2026-12-11",
-   "meta": [
-    "NCT07845500",
-    "Phase 3",
-    "Recruiting"
-   ],
-   "firstSeen": "2026-12-12"
-  },
-  {
    "id": "ct-NCT07949474",
    "type": "trial",
    "topics": [
@@ -8785,21 +9373,34 @@
    "firstSeen": "2026-12-12"
   },
   {
-   "id": "ct-NCT07667400",
-   "type": "trial",
+   "id": "pm-43171787",
+   "type": "paper",
    "topics": [
     "pharma"
    ],
-   "title": "Docetaxel and SX-682 in Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma, Salivary Gland Carcinoma, and Advanced Prostate Cancer",
-   "url": "https://clinicaltrials.gov/study/NCT07667400",
-   "source": "National Cancer Institute (NCI)",
-   "date": "2026-12-10",
+   "title": "RAS-targeted therapies in pancreatic cancer, a rapidly evolving field.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43171787/",
+   "source": "European journal of cancer (Oxford, England : 1990)",
+   "date": "2026-12-11",
    "meta": [
-    "NCT07667400",
-    "Phase 1/Phase 2",
-    "Suspended"
+    "Boilève A, Facchinetti F, Carné Trécesson S et al."
    ],
-   "firstSeen": "2026-12-10"
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "pm-43171704",
+   "type": "paper",
+   "topics": [
+    "crispr"
+   ],
+   "title": "Structure-guided optimization of ionizable lipids for highly efficient liver- and spleen-biased mRNA delivery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43171704/",
+   "source": "Biomaterials",
+   "date": "2026-12-11",
+   "meta": [
+    "Zhang Y, Zhang L, Yang C et al."
+   ],
+   "firstSeen": "2026-12-29"
   },
   {
    "id": "ct-NCT05675410",
@@ -8978,23 +9579,6 @@
    "date": "2026-12-10",
    "meta": [
     "NCT07639021",
-    "Phase 2",
-    "Active not recruiting"
-   ],
-   "firstSeen": "2026-12-11"
-  },
-  {
-   "id": "ct-NCT07466017",
-   "type": "trial",
-   "topics": [
-    "glp1"
-   ],
-   "title": "A Study of CS060380 Tablets in Patients With MASH and Obesity",
-   "url": "https://clinicaltrials.gov/study/NCT07466017",
-   "source": "Cascade Pharmaceuticals, Inc",
-   "date": "2026-12-10",
-   "meta": [
-    "NCT07466017",
     "Phase 2",
     "Active not recruiting"
    ],
@@ -9296,23 +9880,6 @@
     "NCT06284915",
     "Phase 3",
     "Completed"
-   ],
-   "firstSeen": "2026-12-11"
-  },
-  {
-   "id": "ct-NCT04579224",
-   "type": "trial",
-   "topics": [
-    "biologics"
-   ],
-   "title": "Comparing the New Anti-cancer Drug Eribulin With Chemotherapy Against the Usual Chemotherapy Alone in Metastatic Urothelial Cancer",
-   "url": "https://clinicaltrials.gov/study/NCT04579224",
-   "source": "National Cancer Institute (NCI)",
-   "date": "2026-12-10",
-   "meta": [
-    "NCT04579224",
-    "Phase 3",
-    "Active not recruiting"
    ],
    "firstSeen": "2026-12-11"
   },
@@ -10946,6 +11513,21 @@
     "Farzam K, Jan A"
    ],
    "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "pm-43153799",
+   "type": "paper",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Relationship between glycemic excursions and concomitant sleep macro- and micro-architecture among adolescents with type 1 diabetes.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43153799/",
+   "source": "Sleep medicine",
+   "date": "2026-12-08",
+   "meta": [
+    "Rachmiel M, Blatch D, Leshem A et al."
+   ],
+   "firstSeen": "2026-12-29"
   },
   {
    "id": "ct-NCT01143454",
@@ -12873,23 +13455,6 @@
     "NCT06538883",
     "Phase 4",
     "Completed"
-   ],
-   "firstSeen": "2026-12-03"
-  },
-  {
-   "id": "ct-NCT06868914",
-   "type": "trial",
-   "topics": [
-    "pharma"
-   ],
-   "title": "Phase I Trial of High-Density Theta Burst Stimulation (hdTBS)",
-   "url": "https://clinicaltrials.gov/study/NCT06868914",
-   "source": "National Institute on Drug Abuse (NIDA)",
-   "date": "2026-12-03",
-   "meta": [
-    "NCT06868914",
-    "Phase 1",
-    "Not yet recruiting"
    ],
    "firstSeen": "2026-12-03"
   },
@@ -17351,66 +17916,6 @@
     "Peng X, Zhao L, Cheng Y et al."
    ],
    "firstSeen": "2026-12-10"
-  },
-  {
-   "id": "pm-43024197",
-   "type": "paper",
-   "topics": [
-    "longevity"
-   ],
-   "title": "Calculating Epigenetic Clocks from DNA Methylation Data to Index Accelerated Epigenetic Aging.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43024197/",
-   "source": "Methods in molecular biology (Clifton, N.J.)",
-   "date": "2026-11-13",
-   "meta": [
-    "Badhesha H, Arpawong TE, Klopack ET et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43023262",
-   "type": "paper",
-   "topics": [
-    "reprogramming"
-   ],
-   "title": "Metabolic syndrome and Alzheimer's disease: Mechanistic links and precision prevention (Review).",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43023262/",
-   "source": "International journal of molecular medicine",
-   "date": "2026-11-13",
-   "meta": [
-    "Chen H, Ding T, Zhu Y et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43022388",
-   "type": "paper",
-   "topics": [
-    "longevity"
-   ],
-   "title": "From wellness to medicine: Geroscience, biomarkers and the translational emergence of longevity medicine.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43022388/",
-   "source": "Future healthcare journal",
-   "date": "2026-11-13",
-   "meta": [
-    "Fasel CA, Koizia LJ, Harris BHL"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43025710",
-   "type": "paper",
-   "topics": [
-    "reprogramming"
-   ],
-   "title": "Aldo-keto reductase family 1 member B10 in solid tumors: lipid metabolic reprogramming, immune remodeling, and targeted therapy.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43025710/",
-   "source": "Biochemical pharmacology",
-   "date": "2026-11-13",
-   "meta": [
-    "Chen Y, Mi L, Shi J et al."
-   ],
-   "firstSeen": "2026-12-11"
   }
  ]
 }
