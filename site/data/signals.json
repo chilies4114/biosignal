@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:49:44.620Z",
+ "updated": "2026-12-30T23:33:42.606Z",
  "topics": [
   {
    "id": "glp1",
@@ -60,7 +60,7 @@
   "STAT": {
    "ok": 1,
    "failed": 0,
-   "items": 1,
+   "items": 2,
    "errors": []
   },
   "Fierce Biotech": {
@@ -73,6 +73,125 @@
   }
  },
  "items": [
+  {
+   "id": "pm-43257713",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Age-associated T lymphocyte dysregulation disrupts alveolar epithelial homeostasis and promotes emphysema.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257713/",
+   "source": "Cell reports",
+   "date": "2026-12-30",
+   "meta": [
+    "Su Y, Yang X, Ren Z et al."
+   ],
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "pm-43255154",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Advancing Mesenchymal Stem Cell-Based Interventions in Aging: Therapeutic Potential of Mesenchymal Stem Cells and Mesenchymal Stem Cell-Derived Extracellular Vesicles.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255154/",
+   "source": "International journal of stem cells",
+   "date": "2026-12-30",
+   "meta": [
+    "Son D, Choi S, Kim MJ et al."
+   ],
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "pm-43257140",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Cyclin D1 expression characterizes a highly senescent proximal tubular cell subpopulation in injured kidneys.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257140/",
+   "source": "The Journal of clinical investigation",
+   "date": "2026-12-30",
+   "meta": [
+    "Yamada R, Muro K, Iwashige Y et al."
+   ],
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "pm-43255912",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Distance, Survival, and Sex: Addressing a 3-Way Trade-off in Healthspan Trial Recruitment.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255912/",
+   "source": "Computational and structural biotechnology journal",
+   "date": "2026-12-30",
+   "meta": [
+    "Harding AS, Coward J, Feng J et al."
+   ],
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "pm-43254810",
+   "type": "paper",
+   "topics": [
+    "pharma"
+   ],
+   "title": "A Two-Stage Randomized Dose Optimization Design for Biomarker-Targeted Phase I Oncology Trials.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43254810/",
+   "source": "Pharmaceutical statistics",
+   "date": "2026-12-30",
+   "meta": [
+    "Govande S, Pennell NA, Kaizer AM et al."
+   ],
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "pm-43256754",
+   "type": "paper",
+   "topics": [
+    "biologics"
+   ],
+   "title": "A novel anti-glycoprotein bispecific antibody with potent therapeutic potential for EBOV challenge.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256754/",
+   "source": "Emerging microbes & infections",
+   "date": "2026-12-30",
+   "meta": [
+    "Zhang Y, Yang W, Li W et al."
+   ],
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "pm-43257475",
+   "type": "paper",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Recombinant lactoferrin preserves ferritin levels but does not improve endurance performance in healthy active adults.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257475/",
+   "source": "Journal of the International Society of Sports Nutrition",
+   "date": "2026-12-30",
+   "meta": [
+    "Baker PA, Madigan JL, Schnitzler A et al."
+   ],
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "nw-https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/",
+   "type": "news",
+   "topics": [
+    "pharma"
+   ],
+   "title": "STAT+: 3 key issues to watch at the FDA in 2027",
+   "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/",
+   "source": "STAT",
+   "date": "2026-12-30",
+   "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
+   "meta": [],
+   "firstSeen": "2026-12-30"
+  },
   {
    "id": "ct-NCT05642195",
    "type": "trial",
@@ -690,6 +809,21 @@
     "Completed"
    ],
    "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "pm-43254374",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "Vaccines beyond their targets: the science and consequences of non-specific effects.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43254374/",
+   "source": "Expert review of vaccines",
+   "date": "2026-12-29",
+   "meta": [
+    "Vashishtha VM, Kumar P"
+   ],
+   "firstSeen": "2026-12-30"
   },
   {
    "id": "ct-NCT06903923",
@@ -2010,6 +2144,21 @@
     "Inagaki M, Kimura Y, Liu Y et al."
    ],
    "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "pm-43234170",
+   "type": "paper",
+   "topics": [
+    "biologics"
+   ],
+   "title": "Targeting the cGAS-STING pathway in cancer: Preclinical advances, mechanistic insights, and clinical progress of STING agonists and STING ADCs.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234170/",
+   "source": "European journal of pharmacology",
+   "date": "2026-12-23",
+   "meta": [
+    "Nemmani KVS"
+   ],
+   "firstSeen": "2026-12-30"
   },
   {
    "id": "ct-NCT07724457",
@@ -8486,7 +8635,7 @@
    "topics": [
     "reprogramming"
    ],
-   "title": "Noise as a Systemic Neurotoxic Stressor: A Three-Stage Cascade from Cochlear Bioenergetics to Circuit Maladaptation.",
+   "title": "Noise as a systemic neurotoxic stressor: A three-stage cascade from cochlear bioenergetics to circuit maladaptation.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43180000/",
    "source": "Behavioural brain research",
    "date": "2026-12-12",
@@ -8494,6 +8643,21 @@
     "Chen Y, Chen J, Geng Z et al."
    ],
    "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "pm-43179757",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Efficacy of immunotherapy alone or in combination with other drugs in patients with endometrial cancer: a systematic review and meta-analysis of indirect comparison.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179757/",
+   "source": "Cancer treatment reviews",
+   "date": "2026-12-12",
+   "meta": [
+    "Uggeri S, Parrino C, Katrini J et al."
+   ],
+   "firstSeen": "2026-12-30"
   },
   {
    "id": "ct-NCT07574541",
@@ -13846,7 +14010,7 @@
    "topics": [
     "reprogramming"
    ],
-   "title": "Acquired Resistance to Targeted Therapy in Non-Small Cell Lung Cancer: Mechanisms, Adaptation, and Therapeutic Implications.",
+   "title": "Acquired resistance to targeted therapy in non-small cell lung cancer: Mechanisms, adaptation, and therapeutic implications.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43132290/",
    "source": "Critical reviews in oncology/hematology",
    "date": "2026-12-03",
@@ -17826,96 +17990,6 @@
     "Sanchez K, Sánchez Herrera S"
    ],
    "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "pm-43031330",
-   "type": "paper",
-   "topics": [
-    "reprogramming"
-   ],
-   "title": "Exercise Reprograms the Epigenetic-Mitochondrial Axis: Mechanisms of Healthy Aging across Muscle, Brain, and Heart.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43031330/",
-   "source": "Developmental neurobiology",
-   "date": "2026-11-14",
-   "meta": [
-    "Wan Y, He B"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43033486",
-   "type": "paper",
-   "topics": [
-    "biohacking"
-   ],
-   "title": "Subclinical cardiac autonomic and pulmonary dysfunction in ambulatory patients with cervicothoracic intradural spinal tumours: A prospective cross-sectional study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43033486/",
-   "source": "Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia",
-   "date": "2026-11-14",
-   "meta": [
-    "Parani L, Gopalakrishna KN, Prabhuraj AR et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43033430",
-   "type": "paper",
-   "topics": [
-    "biohacking"
-   ],
-   "title": "Evaluation of the Parasympathetic Tone Activity monitor in horses anesthetized with different isoflurane concentrations.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43033430/",
-   "source": "The veterinary quarterly",
-   "date": "2026-11-14",
-   "meta": [
-    "Medina-Bautista F, Ruíz-López P, Navarrete-Calvo R et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43032756",
-   "type": "paper",
-   "topics": [
-    "biohacking"
-   ],
-   "title": "Experience with continuous glucose monitoring in reducing diabetes management burden for older Chinese Americans with cognitive impairment.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43032756/",
-   "source": "Human factors in healthcare",
-   "date": "2026-11-14",
-   "meta": [
-    "Chen E, Wu B, Lipton RB et al."
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43033601",
-   "type": "paper",
-   "topics": [
-    "oncology"
-   ],
-   "title": "Pre-apheresis T-cell fitness in chimeric antigen receptor T-cell therapy.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43033601/",
-   "source": "Translational oncology",
-   "date": "2026-11-14",
-   "meta": [
-    "Chun Y, Li Q, Zhu X"
-   ],
-   "firstSeen": "2026-12-05"
-  },
-  {
-   "id": "pm-43033928",
-   "type": "paper",
-   "topics": [
-    "biohacking"
-   ],
-   "title": "Altered directional brain-heart interactions across resting states and frequency bands in schizophrenia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43033928/",
-   "source": "Behavioural brain research",
-   "date": "2026-11-14",
-   "meta": [
-    "Peng X, Zhao L, Cheng Y et al."
-   ],
-   "firstSeen": "2026-12-10"
   }
  ]
 }
