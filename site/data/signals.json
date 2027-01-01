@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:35:42.638Z",
+ "updated": "2027-01-01T20:54:10.561Z",
  "topics": [
   {
    "id": "glp1",
@@ -74,6 +74,36 @@
  },
  "items": [
   {
+   "id": "pm-43264738",
+   "type": "paper",
+   "topics": [
+    "glp1"
+   ],
+   "title": "The lived experiences of patients with obesity using and discontinuing semaglutide or tirzepatide for weight loss.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264738/",
+   "source": "Obesity pillars",
+   "date": "2027-01-01",
+   "meta": [
+    "Nicklas JM, King LE, Lockhart S et al."
+   ],
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "pm-43265048",
+   "type": "paper",
+   "topics": [
+    "biologics"
+   ],
+   "title": "CD1d is expressed by solid tumors and can be targeted using a CD1d-Vδ2 bispecific antibody to combine tumor lysis and immune modulation.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265048/",
+   "source": "Molecular therapy. Oncology",
+   "date": "2027-01-01",
+   "meta": [
+    "de Jong M, Veth M, Sanders J et al."
+   ],
+   "firstSeen": "2027-01-01"
+  },
+  {
    "id": "pm-43259559",
    "type": "paper",
    "topics": [
@@ -87,6 +117,51 @@
     "Krishna S, Charalampous CM, Chatzipanagiotou OP et al."
    ],
    "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "pm-43263291",
+   "type": "paper",
+   "topics": [
+    "oncology"
+   ],
+   "title": "Adoptive T-cell therapy for lung cancer: clinical progress, therapeutic barriers, and future engineering strategies.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263291/",
+   "source": "Biochimica et biophysica acta. Reviews on cancer",
+   "date": "2026-12-31",
+   "meta": [
+    "Sun Y, Xie Z, Chen H et al."
+   ],
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "pm-43262843",
+   "type": "paper",
+   "topics": [
+    "mrna"
+   ],
+   "title": "Dual-genotype multi-epitope vaccine targeting high-risk HPV types 16 and 18 against prostate cancer: A reverse vaccinomics-supported mRNA vaccine construction.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43262843/",
+   "source": "Molecular immunology",
+   "date": "2026-12-31",
+   "meta": [
+    "Paul I, Tewari M, Ray S et al."
+   ],
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "pm-43263471",
+   "type": "paper",
+   "topics": [
+    "biohacking"
+   ],
+   "title": "Effects of Recreational Football on Cardiometabolic Health: A Bayesian Meta-Analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263471/",
+   "source": "International journal of sports medicine",
+   "date": "2026-12-31",
+   "meta": [
+    "Yang L, Lu Y, Tan Z et al."
+   ],
+   "firstSeen": "2027-01-01"
   },
   {
    "id": "pm-43257713",
@@ -17940,131 +18015,6 @@
     "Ackermann SP, Poppa T, Nazif B et al."
    ],
    "firstSeen": "2026-12-10"
-  },
-  {
-   "id": "ct-NCT06399809",
-   "type": "trial",
-   "topics": [
-    "longevity"
-   ],
-   "title": "Fisetin to Reduce Senescence and Mobility Impairment in PAD",
-   "url": "https://clinicaltrials.gov/study/NCT06399809",
-   "source": "Northwestern University",
-   "date": "2026-11-16",
-   "meta": [
-    "NCT06399809",
-    "Phase 2",
-    "Recruiting"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "ct-NCT07939308",
-   "type": "trial",
-   "topics": [
-    "crispr"
-   ],
-   "title": "AI-Empowered Dignity Therapy for the Elderly in Community Integrated Care Centers and Daycare Centers",
-   "url": "https://clinicaltrials.gov/study/NCT07939308",
-   "source": "Kaohsiung Medical University Chung-Ho Memorial Hospital",
-   "date": "2026-11-16",
-   "meta": [
-    "NCT07939308",
-    "Recruiting"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "ct-NCT07492316",
-   "type": "trial",
-   "topics": [
-    "mrna"
-   ],
-   "title": "RNA-lipid Particle (RNA-LP) Vaccines for Recurrent/Progressive Medulloblastoma (MB)",
-   "url": "https://clinicaltrials.gov/study/NCT07492316",
-   "source": "University of Florida",
-   "date": "2026-11-16",
-   "meta": [
-    "NCT07492316",
-    "Phase 1",
-    "Recruiting"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43036820",
-   "type": "paper",
-   "topics": [
-    "crispr"
-   ],
-   "title": "A genetic engineering toolkit for the probiotic yeast Saccharomyces boulardii.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43036820/",
-   "source": "Synthetic and systems biotechnology",
-   "date": "2026-11-16",
-   "meta": [
-    "Dong H, Xiao C, Zhang Y"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43038887",
-   "type": "paper",
-   "topics": [
-    "reprogramming"
-   ],
-   "title": "RNA-seq and CUT&Tag analyses reveal histone lactylation mediated-epigenetic reprogramming in heart failure.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43038887/",
-   "source": "Pathology, research and practice",
-   "date": "2026-11-16",
-   "meta": [
-    "Zhou S, Huang T, Wang H et al."
-   ],
-   "firstSeen": "2026-12-03"
-  },
-  {
-   "id": "pm-43039084",
-   "type": "paper",
-   "topics": [
-    "longevity"
-   ],
-   "title": "Cancer- and treatment-related accelerated biological ageing and cognitive frailty in older adults: Mechanisms and clinical implications.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43039084/",
-   "source": "Ageing research reviews",
-   "date": "2026-11-16",
-   "meta": [
-    "Su L, Liu Q, Qiu L et al."
-   ],
-   "firstSeen": "2026-12-11"
-  },
-  {
-   "id": "pm-43038756",
-   "type": "paper",
-   "topics": [
-    "crispr"
-   ],
-   "title": "PIK-75 suppresses SREBP-dependent sterol-synthesis genes in PIK3CA-altered small-cell lung cancer cells, but attribution to p110α remains unresolved.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43038756/",
-   "source": "Computational biology and chemistry",
-   "date": "2026-11-16",
-   "meta": [
-    "Movaqar A, Yaghoubi A, Rezaee SA"
-   ],
-   "firstSeen": "2026-12-12"
-  },
-  {
-   "id": "pm-43038634",
-   "type": "paper",
-   "topics": [
-    "longevity"
-   ],
-   "title": "Do lifestyle interventions slow epigenetic aging in middle-aged and older adults? A systematic review and meta-analysis of randomized controlled trials.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43038634/",
-   "source": "Archives of gerontology and geriatrics",
-   "date": "2026-11-16",
-   "meta": [
-    "Sanchez K, Sánchez Herrera S"
-   ],
-   "firstSeen": "2026-12-15"
   }
  ]
 }
