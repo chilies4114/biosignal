@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:54:10.561Z",
+ "updated": "2027-01-02T18:58:30.234Z",
  "topics": [
   {
    "id": "glp1",
@@ -74,6 +74,21 @@
  },
  "items": [
   {
+   "id": "pm-43265823",
+   "type": "paper",
+   "topics": [
+    "reprogramming"
+   ],
+   "title": "Overcoming Immunotherapy Failure by Targeting Ferroptosis Resistance Pathways and Ferroptosis-Related Epigenetic Reprogramming in Drug-Resistant Tumours.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265823/",
+   "source": "Cell proliferation",
+   "date": "2027-01-02",
+   "meta": [
+    "Fu Y, Han Y, Beeraka NM et al."
+   ],
+   "firstSeen": "2027-01-02"
+  },
+  {
    "id": "pm-43264738",
    "type": "paper",
    "topics": [
@@ -102,6 +117,21 @@
     "de Jong M, Veth M, Sanders J et al."
    ],
    "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "pm-43265477",
+   "type": "paper",
+   "topics": [
+    "longevity"
+   ],
+   "title": "Codon-specific tRNA hydroxylation by ALKBH8 drives chronic inflammation and represents a senomorphic target for healthy aging.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265477/",
+   "source": "Science advances",
+   "date": "2027-01-01",
+   "meta": [
+    "Xu J, Min D, Huang H et al."
+   ],
+   "firstSeen": "2027-01-02"
   },
   {
    "id": "pm-43259559",
@@ -6960,6 +6990,21 @@
     "O'Leary C, Alabdallah K, Shahab S et al."
    ],
    "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "pm-43197738",
+   "type": "paper",
+   "topics": [
+    "glp1"
+   ],
+   "title": "Semaglutide improves cardiovascular outcome compared to placebo: a systematic review, meta-analysis, and meta-regression.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43197738/",
+   "source": "Scandinavian cardiovascular journal : SCJ",
+   "date": "2026-12-16",
+   "meta": [
+    "Ala M, Moheb Aleaba M"
+   ],
+   "firstSeen": "2027-01-02"
   },
   {
    "id": "ct-NCT07715903",
@@ -17938,83 +17983,6 @@
     "Schultz SE, Barreto JN, Mead-Harvey C et al."
    ],
    "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43045435",
-   "type": "paper",
-   "topics": [
-    "glp1"
-   ],
-   "title": "Innovative Treatments for Obstructive Sleep Apnea.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43045435/",
-   "source": "Neurologic clinics",
-   "date": "2026-11-17",
-   "meta": [
-    "Khosla S, Sidorski K, Glinka S"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "ct-NCT07937696",
-   "type": "trial",
-   "topics": [
-    "mrna"
-   ],
-   "title": "A Vaccine (Nous-209) for the Reduction of Colorectal Lesion Size in Patients With Lynch Syndrome",
-   "url": "https://clinicaltrials.gov/study/NCT07937696",
-   "source": "National Cancer Institute (NCI)",
-   "date": "2026-11-17",
-   "meta": [
-    "NCT07937696",
-    "Phase 2",
-    "Not yet recruiting"
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
-   "id": "pm-43044626",
-   "type": "paper",
-   "topics": [
-    "oncology"
-   ],
-   "title": "Neoadjuvant nivolumab plus ipilimumab in surgically resectable hepatocellular carcinoma (PRIME-HCC): a prospective, phase 1b, single-arm trial and translational analyses.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43044626/",
-   "source": "The Lancet. Oncology",
-   "date": "2026-11-17",
-   "meta": [
-    "D'Alessio A, Fulgenzi CAM, Pai M et al."
-   ],
-   "firstSeen": "2026-12-02"
-  },
-  {
-   "id": "pm-43044483",
-   "type": "paper",
-   "topics": [
-    "crispr"
-   ],
-   "title": "AS1411-targeted nanomedicines for precision cancer therapy: Advances, mechanisms, and translational perspectives.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43044483/",
-   "source": "Biomaterials advances",
-   "date": "2026-11-17",
-   "meta": [
-    "Mishra G, Leharwani M, Alasmari TM et al."
-   ],
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "pm-43045001",
-   "type": "paper",
-   "topics": [
-    "biohacking"
-   ],
-   "title": "Cardiac vagal and cardiac sympathetic activity in healthy humans during and after face immersion.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43045001/",
-   "source": "Physiology & behavior",
-   "date": "2026-11-17",
-   "meta": [
-    "Ackermann SP, Poppa T, Nazif B et al."
-   ],
-   "firstSeen": "2026-12-10"
   }
  ]
 }
